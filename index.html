@@ -11,19 +11,11 @@
 <meta property="og:url" content="https://codewithriyad.github.io/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 <style>
-  :root{
-    --bg:#060a17; --bg2:#0b1124; --card:rgba(255,255,255,.04);
-    --text:#f3f6ff; --muted:#aab6da; --accent:#7c9bff; --accent2:#3ee6c4; --accent3:#c084fc;
-    --border:rgba(255,255,255,.09); --radius:22px;
-  }
+  :root{--bg:#060a17;--bg2:#0b1124;--card:rgba(255,255,255,.04);--text:#f3f6ff;--muted:#aab6da;--accent:#7c9bff;--accent2:#3ee6c4;--accent3:#c084fc;--border:rgba(255,255,255,.09);--radius:22px}
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-  .bgfx{position:fixed;inset:0;z-index:-2;background:
-    radial-gradient(950px 540px at 88% -8%,rgba(124,155,255,.3),transparent 55%),
-    radial-gradient(780px 470px at -8% 18%,rgba(62,230,196,.17),transparent 52%),
-    radial-gradient(720px 520px at 55% 108%,rgba(192,132,252,.15),transparent 55%),
-    linear-gradient(180deg,var(--bg),var(--bg2))}
+  .bgfx{position:fixed;inset:0;z-index:-2;background:radial-gradient(950px 540px at 88% -8%,rgba(124,155,255,.3),transparent 55%),radial-gradient(780px 470px at -8% 18%,rgba(62,230,196,.17),transparent 52%),radial-gradient(720px 520px at 55% 108%,rgba(192,132,252,.15),transparent 55%),linear-gradient(180deg,var(--bg),var(--bg2))}
   .gridfx{position:fixed;inset:0;z-index:-1;opacity:.35;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
   .orb{position:absolute;border-radius:50%;filter:blur(72px);opacity:.5;animation:float 15s ease-in-out infinite}
   .orb.a{width:350px;height:350px;background:#3550c8;top:-95px;right:6%}
@@ -32,7 +24,7 @@
   @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-28px)}}
   a{color:inherit;text-decoration:none}
   .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
-  header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(6,10,23,.72);border-bottom:1px solid var(--border)}
+  header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rgba(6,10,23,.72);border-bottom:1px solid var(--border)}
   nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
   .brand{font-weight:850;letter-spacing:.6px;font-size:1.05rem}
   .brand span{color:var(--accent2)}
@@ -41,33 +33,39 @@
   .navlinks a:hover{color:var(--text)}
   .navlinks a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:.25s}
   .navlinks a:hover::after{width:100%}
-  .hero{padding:96px 0 60px;display:grid;grid-template-columns:1.55fr .85fr;gap:42px;align-items:center}
+  .hero{padding:84px 0 56px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
   .kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid var(--border);border-radius:999px;color:var(--accent2);font-size:.79rem;letter-spacing:1.8px;text-transform:uppercase;background:rgba(62,230,196,.06)}
   .kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 12px var(--accent2);animation:pulse 2s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-  h1{font-size:clamp(2.5rem,5.8vw,4.2rem);line-height:1.08;margin:20px 0 8px;font-weight:880;letter-spacing:-.5px}
+  h1{font-size:clamp(2.4rem,5.4vw,3.9rem);line-height:1.08;margin:20px 0 8px;font-weight:880;letter-spacing:-.5px}
   h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent2) 55%,var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .role{font-size:clamp(1.05rem,2.4vw,1.42rem);font-weight:650}
+  .role{font-size:clamp(1.05rem,2.4vw,1.4rem);font-weight:650}
   .role .typed{color:var(--accent2)}
   .caret{display:inline-block;width:2px;height:1.05em;background:var(--accent2);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
-  .lead{color:var(--muted);margin:16px 0 28px;max-width:590px;font-size:1.03rem}
+  .lead{color:var(--muted);margin:16px 0 26px;max-width:560px;font-size:1.02rem}
   .btns{display:flex;gap:14px;flex-wrap:wrap}
   .btn{padding:13px 25px;border-radius:13px;font-weight:700;font-size:.95rem;border:1px solid var(--border);transition:.22s;background:rgba(255,255,255,.03)}
   .btn.primary{background:linear-gradient(92deg,var(--accent),#4f6fe8);border:none;color:#fff;box-shadow:0 14px 34px rgba(79,111,232,.38)}
   .btn:hover{transform:translateY(-3px);border-color:rgba(124,155,255,.55)}
-  .stats{display:flex;gap:36px;margin-top:38px;flex-wrap:wrap}
-  .stat b{display:block;font-size:1.45rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stats{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap}
+  .stat b{display:block;font-size:1.4rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
   .stat span{color:var(--muted);font-size:.85rem}
-  .avatar-wrap{text-align:center}
-  .avatar-ring{width:236px;height:236px;margin:0 auto;border-radius:50%;padding:5px;background:conic-gradient(from 120deg,var(--accent),var(--accent2),var(--accent3),var(--accent));animation:spin 9s linear infinite;box-shadow:0 24px 60px rgba(0,0,0,.45)}
-  @keyframes spin{to{transform:rotate(360deg)}}
-  .avatar-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--bg);animation:spinrev 9s linear infinite}
-  @keyframes spinrev{to{transform:rotate(-360deg)}}
-  .avatar-card{margin-top:20px;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:20px;backdrop-filter:blur(8px)}
-  .avatar-card h3{font-size:1.1rem}
-  .avatar-card p{color:var(--muted);font-size:.92rem}
-  .loc{margin-top:8px;font-size:.88rem;color:var(--accent2)}
+  .window{background:rgba(10,15,32,.88);border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);backdrop-filter:blur(10px)}
+  .winbar{display:flex;align-items:center;gap:8px;padding:11px 14px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--border);font-size:.8rem;color:var(--muted)}
+  .dot{width:11px;height:11px;border-radius:50%}
+  .dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
+  .winbar .title{margin-left:8px;font-family:Consolas,monospace}
+  .code{padding:18px 20px;font-family:Consolas,'Courier New',monospace;font-size:.86rem;line-height:1.75;white-space:pre-wrap;min-height:280px}
+  .code .kw{color:#c084fc}.code .str{color:#3ee6c4}.code .fn{color:#7c9bff}.code .cm{color:#64748b}.code .num{color:#fbbf24}
+  .floatbadge{position:absolute;padding:9px 15px;border-radius:12px;background:rgba(10,15,32,.9);border:1px solid var(--border);font-size:.8rem;font-weight:700;box-shadow:0 16px 36px rgba(0,0,0,.45);animation:float 7s ease-in-out infinite}
+  .hero-right{position:relative}
+  .fb1{top:-16px;right:14px;color:var(--accent2)}
+  .fb2{bottom:26px;left:-14px;color:#fbbf24;animation-delay:-3s}
+  .avatar-row{display:flex;align-items:center;gap:16px;margin-top:22px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px 18px;backdrop-filter:blur(8px)}
+  .avatar-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--accent2)}
+  .avatar-row h3{font-size:1rem}
+  .avatar-row p{color:var(--muted);font-size:.86rem}
   .marquee{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0;background:rgba(255,255,255,.02)}
   .marquee-track{display:flex;gap:44px;width:max-content;animation:scroll 26s linear infinite;color:var(--muted);font-weight:650;letter-spacing:1.2px;text-transform:uppercase;font-size:.82rem;white-space:nowrap}
   .marquee-track b{color:var(--accent2)}
@@ -77,16 +75,50 @@
   .sec-head .no{color:var(--accent2);font-weight:800;font-size:.95rem}
   h2{font-size:1.9rem;font-weight:830}
   .sub{color:var(--muted);margin-bottom:28px;max-width:670px}
+  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+  .tab{padding:10px 18px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);color:var(--muted);font-weight:700;font-size:.88rem;cursor:pointer;transition:.2s}
+  .tab.active{background:linear-gradient(92deg,var(--accent),#4f6fe8);color:#fff;border-color:transparent}
+  .tab:hover{color:var(--text)}
+  .panel{display:none}
+  .panel.active{display:block;animation:fade .4s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  .mock-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
+  .mock-note{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;backdrop-filter:blur(8px)}
+  .mock-note h3{margin-bottom:8px}
+  .mock-note p{color:var(--muted);font-size:.95rem}
+  .mock-note ul{list-style:none;margin-top:12px;color:var(--muted);font-size:.93rem}
+  .mock-note li{padding:4px 0 4px 24px;position:relative}
+  .mock-note li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
+  .popup{padding:20px}
+  .popup .phead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+  .popup .phead b{font-size:.95rem}
+  .credit{background:linear-gradient(92deg,rgba(124,155,255,.2),rgba(62,230,196,.14));border:1px solid rgba(124,155,255,.35);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;margin-bottom:12px;font-size:.9rem}
+  .field{background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:9px;font-size:.86rem;color:var(--muted);display:flex;justify-content:space-between}
+  .field b{color:var(--text)}
+  .fillbtn{width:100%;padding:12px;border:none;border-radius:11px;background:linear-gradient(92deg,var(--accent),#4f6fe8);color:#fff;font-weight:800;cursor:pointer;margin-top:6px}
+  .dash{padding:20px}
+  .dashrow{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:.9rem}
+  .dashrow span{color:var(--muted)}
+  .bars{display:flex;align-items:flex-end;gap:8px;height:90px;margin-top:16px}
+  .bar{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--accent2),var(--accent));animation:grow 1.2s ease both}
+  @keyframes grow{from{height:8%}to{height:var(--h)}}
+  .chat{padding:18px;display:flex;flex-direction:column;gap:10px}
+  .msg{max-width:82%;padding:10px 14px;border-radius:14px;font-size:.88rem}
+  .msg.in{background:rgba(255,255,255,.07);align-self:flex-start;border-bottom-left-radius:4px}
+  .msg.out{background:linear-gradient(92deg,var(--accent),#4f6fe8);align-self:flex-end;border-bottom-right-radius:4px}
+  .msg small{display:block;opacity:.65;font-size:.7rem;margin-top:3px;text-align:right}
+  .term{padding:18px 20px;font-family:Consolas,monospace;font-size:.84rem;line-height:1.8;color:#a5f3c8;white-space:pre-wrap}
+  .term .dim{color:#64748b}
   .spotlight{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;background:linear-gradient(150deg,rgba(124,155,255,.14),rgba(62,230,196,.06));border:1px solid rgba(124,155,255,.3);border-radius:26px;padding:32px;backdrop-filter:blur(8px)}
   .spotlight h3{font-size:1.5rem;margin:10px 0}
   .spotlight p{color:var(--muted)}
   .spotlight ul{list-style:none;margin-top:14px;color:var(--muted)}
   .spotlight li{padding:5px 0 5px 26px;position:relative}
   .spotlight li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
-  .spotlight .panel{background:rgba(6,10,23,.55);border:1px solid var(--border);border-radius:18px;padding:22px;align-self:center}
-  .spotlight .panel div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:.93rem}
-  .spotlight .panel div:last-child{border-bottom:none}
-  .spotlight .panel span{color:var(--muted)}
+  .spotlight .panelbox{background:rgba(6,10,23,.55);border:1px solid var(--border);border-radius:18px;padding:22px;align-self:center}
+  .spotlight .panelbox div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:.93rem}
+  .spotlight .panelbox div:last-child{border-bottom:none}
+  .spotlight .panelbox span{color:var(--muted)}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
   .card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;backdrop-filter:blur(8px);transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden;transform-style:preserve-3d;will-change:transform}
   .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));opacity:0;transition:.25s}
@@ -112,15 +144,19 @@
   .step .n{font-size:2rem;font-weight:880;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
   .step h3{margin:8px 0 6px;font-size:1.05rem}
   .step p{color:var(--muted);font-size:.92rem}
-  .skills{display:flex;flex-wrap:wrap;gap:10px}
-  .chip{padding:9px 17px;border-radius:999px;background:var(--card);border:1px solid var(--border);font-size:.9rem;color:var(--muted);transition:.2s}
-  .chip:hover{border-color:rgba(62,230,196,.5);color:var(--text);transform:translateY(-2px)}
-  .chip b{color:var(--text)}
+  .layers{display:flex;flex-direction:column;gap:10px}
+  .layer{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 16px;backdrop-filter:blur(8px);transition:.2s}
+  .layer:hover{border-color:rgba(62,230,196,.45);transform:translateX(4px)}
+  .layer .lid{font-family:Consolas,monospace;font-weight:800;color:var(--accent2);background:rgba(62,230,196,.08);border:1px solid rgba(62,230,196,.3);border-radius:9px;text-align:center;padding:6px 0}
+  .layer b{font-size:.95rem}
+  .layer span{color:var(--muted);font-size:.85rem}
+  .ghstats{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
+  .ghstats img{max-width:100%;border-radius:14px}
   .contact{text-align:center;background:linear-gradient(160deg,rgba(124,155,255,.13),rgba(62,230,196,.07));border:1px solid var(--border);border-radius:26px;padding:48px 24px;backdrop-filter:blur(8px)}
   footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:.9rem;text-align:center}
   .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
-  @media(max-width:840px){.hero{grid-template-columns:1fr;padding-top:58px}.navlinks{display:none}.avatar-ring{width:192px;height:192px}.spotlight{grid-template-columns:1fr}}
+  @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:56px}.navlinks{display:none}.spotlight{grid-template-columns:1fr}.mock-grid{grid-template-columns:1fr}.fb2{left:4px}}
 </style>
 </head>
 <body>
@@ -131,6 +167,7 @@
     <nav>
       <div class="brand">CODEWITHRIYAD<span>.</span></div>
       <div class="navlinks">
+        <a href="#workstation">Workstation</a>
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
         <a href="#services">Services</a>
@@ -157,13 +194,17 @@
         <div class="stat"><b>End-to-End</b><span>Build · Ship · Support</span></div>
         <div class="stat"><b>Real Products</b><span>Used by real customers</span></div>
       </div>
+      <div class="avatar-row">
+        <img src="https://avatars.githubusercontent.com/u/209291357?v=4" alt="MD RIYAD PARVEZ">
+        <div><h3>MD RIYAD PARVEZ</h3><p>Software Developer @ Swap Tech · 📍 Santhia Bazar, Pabna, Bangladesh</p></div>
+      </div>
     </div>
-    <div class="avatar-wrap">
-      <div class="avatar-ring"><img src="https://avatars.githubusercontent.com/u/209291357?v=4" alt="MD RIYAD PARVEZ"></div>
-      <div class="avatar-card">
-        <h3>MD RIYAD PARVEZ</h3>
-        <p>Software Developer @ Swap Tech</p>
-        <p class="loc">📍 Santhia Bazar, Pabna, Bangladesh</p>
+    <div class="hero-right">
+      <div class="floatbadge fb1">🧩 Chrome · Firefox</div>
+      <div class="floatbadge fb2">💳 bKash Payments</div>
+      <div class="window">
+        <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">riyad@swaptech: ~/products</span></div>
+        <div class="code" id="codebox"></div>
       </div>
     </div>
   </div>
@@ -175,8 +216,121 @@
 </div></div>
 
 <main class="wrap">
+  <section id="workstation" class="reveal">
+    <div class="sec-head"><span class="no">01</span><h2>Inside My Workstation</h2></div>
+    <p class="sub">Not just code — complete product systems. Explore the tools I build and run every day.</p>
+    <div class="tabs">
+      <button class="tab active" data-panel="p-ext">🧩 Extension</button>
+      <button class="tab" data-panel="p-admin">📊 Admin Panel</button>
+      <button class="tab" data-panel="p-support">💬 Support</button>
+      <button class="tab" data-panel="p-deploy">🚀 Deploy</button>
+    </div>
+
+    <div class="panel active" id="p-ext">
+      <div class="mock-grid">
+        <div class="window">
+          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">ST TeleTalk Job Auto-Filler</span></div>
+          <div class="popup">
+            <div class="phead"><b>🧩 Auto-Filler</b><span style="color:var(--accent2);font-size:.8rem">● Active</span></div>
+            <div class="credit"><span>Credits</span><b>25</b></div>
+            <div class="field"><span>Applicant</span><b>MD RIYAD PARVEZ</b></div>
+            <div class="field"><span>Mobile</span><b>01XXXXXXXXX</b></div>
+            <div class="field"><span>SSC · HSC · Graduation</span><b>Ready ✓</b></div>
+            <button class="fillbtn" id="fillbtn">Fill Application Form</button>
+            <p id="fillmsg" style="text-align:center;color:var(--accent2);font-size:.85rem;margin-top:10px;min-height:1.2em"></p>
+          </div>
+        </div>
+        <div class="mock-note">
+          <h3>The Extension Experience</h3>
+          <p>Job applicants fill a full Teletalk application form in seconds — accurately, with one click.</p>
+          <ul>
+            <li>5 free trial credits for every new user</li>
+            <li>Device-bound license activation</li>
+            <li>PDF import of previous applications</li>
+            <li>Undo fill &amp; fill report built in</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-admin">
+      <div class="mock-grid">
+        <div class="window">
+          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Swap Tech Admin</span></div>
+          <div class="dash">
+            <div class="dashrow"><span>Active licenses</span><b>Live</b></div>
+            <div class="dashrow"><span>Payments</span><b>bKash · Nagad · Rocket</b></div>
+            <div class="dashrow"><span>Support tickets</span><b>Telegram-connected</b></div>
+            <div class="dashrow"><span>Branding</span><b>Server-driven</b></div>
+            <div class="bars">
+              <div class="bar" style="--h:45%"></div><div class="bar" style="--h:65%"></div><div class="bar" style="--h:55%"></div><div class="bar" style="--h:80%"></div><div class="bar" style="--h:70%"></div><div class="bar" style="--h:95%"></div><div class="bar" style="--h:85%"></div>
+            </div>
+          </div>
+        </div>
+        <div class="mock-note">
+          <h3>The Business Behind the Product</h3>
+          <p>Every product I ship comes with the full system to sell and support it.</p>
+          <ul>
+            <li>License &amp; credit management</li>
+            <li>Automatic bKash payment verification</li>
+            <li>Per-user data isolation</li>
+            <li>Audit log, backup &amp; expiry tracking</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-support">
+      <div class="mock-grid">
+        <div class="window">
+          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Support — Telegram</span></div>
+          <div class="chat">
+            <div class="msg in">ভাই, license key টা হারিয়ে ফেলেছি 😟<small>10:42</small></div>
+            <div class="msg out">চিন্তা নেই! আপনার payment mobile number দিয়ে Key Check page থেকে active key দেখতে পারবেন 👍<small>10:43 ✓✓</small></div>
+            <div class="msg in">পেয়ে গেছি, ধন্যবাদ! 🔥<small>10:44</small></div>
+          </div>
+        </div>
+        <div class="mock-note">
+          <h3>Support That Actually Answers</h3>
+          <p>Website tickets flow straight into Telegram — customers get fast, human replies.</p>
+          <ul>
+            <li>Website ticket → Telegram → reply in chat</li>
+            <li>One-tap payment Approve / Reject</li>
+            <li>Key recovery by payment mobile number</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" id="p-deploy">
+      <div class="mock-grid">
+        <div class="window">
+          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">deploy — production</span></div>
+          <div class="term">$ npm run build
+<span class="dim">✓ tests passed · dist ready</span>
+$ zip -r store-package.zip dist
+<span class="dim">✓ Chrome Web Store package</span>
+$ sign firefox.xpi --amo
+<span class="dim">✓ Mozilla signed · v2.2.3</span>
+$ deploy autofiller.swaptechbd.com
+<span class="dim">✓ live · auto-update active</span>
+<span style="color:#fbbf24">🚀 Shipped to production</span></div>
+        </div>
+        <div class="mock-note">
+          <h3>Ship It. Support It.</h3>
+          <p>From first commit to store release and live updates — the full cycle, handled end to end.</p>
+          <ul>
+            <li>Chrome Web Store &amp; Mozilla AMO releases</li>
+            <li>Signed builds with auto-update</li>
+            <li>Linux server deployment &amp; monitoring</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="about" class="reveal">
-    <div class="sec-head"><span class="no">01</span><h2>About Me</h2></div>
+    <div class="sec-head"><span class="no">02</span><h2>About Me</h2></div>
     <p class="sub">A product-focused developer who ships complete, working solutions.</p>
     <div class="about">
       <p>I'm the developer behind <b>Swap Tech</b>, where I build software products used by real customers. My flagship product is <b>ST TeleTalk Job Auto-Filler</b> — a Chrome &amp; Firefox extension that helps job applicants fill Teletalk job application forms quickly and accurately, complete with license activation, a credit system, online payments and customer support.</p>
@@ -197,9 +351,12 @@
           <li>bKash payments with automatic key delivery</li>
           <li>Telegram-powered customer support</li>
         </ul>
-        <div class="btns" style="margin-top:20px"><a class="btn primary" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">Visit Product →</a></div>
+        <div class="btns" style="margin-top:20px">
+          <a class="btn primary" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">Visit Product →</a>
+          <a class="btn" href="https://github.com/codewithriyad/st-teletalk-job-auto-filler/releases/latest" target="_blank" rel="noopener">GitHub Release</a>
+        </div>
       </div>
-      <div class="panel">
+      <div class="panelbox">
         <div><span>Platforms</span><b>Chrome · Firefox</b></div>
         <div><span>Activation</span><b>License Key</b></div>
         <div><span>Payments</span><b>bKash · Nagad · Rocket</b></div>
@@ -210,7 +367,7 @@
   </section>
 
   <section id="projects" class="reveal">
-    <div class="sec-head"><span class="no">02</span><h2>Featured Projects</h2></div>
+    <div class="sec-head"><span class="no">03</span><h2>Featured Projects</h2></div>
     <p class="sub">Products and tools I've built, shipped and maintain.</p>
     <div class="grid">
       <div class="card tilt">
@@ -251,7 +408,7 @@
   </section>
 
   <section id="services" class="reveal">
-    <div class="sec-head"><span class="no">03</span><h2>What I Do</h2></div>
+    <div class="sec-head"><span class="no">04</span><h2>What I Do</h2></div>
     <p class="sub">From a rough idea to a shipped, supported product.</p>
     <div class="svc">
       <div class="card"><div class="icon">🧩</div><h3>Browser Extensions</h3><p>Chrome &amp; Firefox extensions with store-ready builds, auto-updates and licensing.</p></div>
@@ -261,8 +418,20 @@
     </div>
   </section>
 
+  <section id="skills" class="reveal">
+    <div class="sec-head"><span class="no">05</span><h2>Skills Stack</h2></div>
+    <p class="sub">Layer by layer — the stack behind every product I ship.</p>
+    <div class="layers">
+      <div class="layer"><span class="lid">L5</span><div><b>Product Systems</b><br><span>Licensing · Credits · Payments · Support</span></div><span>💳</span></div>
+      <div class="layer"><span class="lid">L4</span><div><b>Browser Extensions</b><br><span>Chrome · Firefox · Store releases · Auto-update</span></div><span>🧩</span></div>
+      <div class="layer"><span class="lid">L3</span><div><b>Web &amp; Automation</b><br><span>JavaScript · TypeScript · PHP · Form automation</span></div><span>⚙️</span></div>
+      <div class="layer"><span class="lid">L2</span><div><b>Apps &amp; Tools</b><br><span>Python · Kotlin · Rust · Desktop utilities</span></div><span>🖥️</span></div>
+      <div class="layer"><span class="lid">L1</span><div><b>Infrastructure</b><br><span>Linux servers · Git &amp; GitHub · Telegram Bot API</span></div><span>🚀</span></div>
+    </div>
+  </section>
+
   <section class="reveal">
-    <div class="sec-head"><span class="no">04</span><h2>How I Work</h2></div>
+    <div class="sec-head"><span class="no">06</span><h2>How I Work</h2></div>
     <p class="sub">Every product goes through the same disciplined cycle.</p>
     <div class="process">
       <div class="step"><div class="n">01</div><h3>Idea</h3><p>Start from a real problem people actually face every day.</p></div>
@@ -272,22 +441,12 @@
     </div>
   </section>
 
-  <section id="skills" class="reveal">
-    <div class="sec-head"><span class="no">05</span><h2>Skills &amp; Tech Stack</h2></div>
-    <p class="sub">Technologies I use to build and ship products.</p>
-    <div class="skills">
-      <span class="chip"><b>Python</b></span>
-      <span class="chip"><b>JavaScript</b></span>
-      <span class="chip"><b>TypeScript</b></span>
-      <span class="chip"><b>PHP</b></span>
-      <span class="chip"><b>Kotlin</b></span>
-      <span class="chip">Chrome &amp; Firefox Extensions</span>
-      <span class="chip">Web Automation</span>
-      <span class="chip">Telegram Bot API</span>
-      <span class="chip">Payment Integration</span>
-      <span class="chip">Linux Servers</span>
-      <span class="chip">Git &amp; GitHub</span>
-      <span class="chip">Product Licensing Systems</span>
+  <section class="reveal">
+    <div class="sec-head"><span class="no">07</span><h2>GitHub Activity</h2></div>
+    <p class="sub">Live from my GitHub profile.</p>
+    <div class="ghstats">
+      <img src="https://github-readme-stats.vercel.app/api?username=codewithriyad&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=codewithriyad&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165">
     </div>
   </section>
 
@@ -315,6 +474,33 @@ function tick(){const word=words[w];el.textContent=word.slice(0,c);
   else{c--;if(c===0){del=false;w=(w+1)%words.length}}
   setTimeout(tick,del?38:72)}
 tick();
+const codeLines=[
+'<span class="cm">// Swap Tech — product builder</span>',
+'<span class="kw">const</span> developer = {',
+'  name: <span class="str">"MD RIYAD PARVEZ"</span>,',
+'  stack: [<span class="str">"Python"</span>, <span class="str">"JavaScript"</span>, <span class="str">"PHP"</span>],',
+'  flagship: <span class="str">"ST TeleTalk Job Auto-Filler"</span>,',
+'  ships: <span class="kw">true</span>',
+'};',
+'',
+'<span class="kw">function</span> <span class="fn">buildProduct</span>(idea) {',
+'  <span class="kw">return</span> design(idea)',
+'    .<span class="fn">develop</span>()',
+'    .<span class="fn">addLicensing</span>()',
+'    .<span class="fn">addPayments</span>(<span class="str">"bKash"</span>)',
+'    .<span class="fn">launch</span>(); <span class="cm">// 🚀</span>',
+'}'
+];
+const codebox=document.getElementById('codebox');let li=0;
+function typeCode(){if(li<codeLines.length){codebox.innerHTML+=codeLines[li]+'\n';li++;setTimeout(typeCode,260)}}
+typeCode();
+document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
+  document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));
+  t.classList.add('active');document.getElementById(t.dataset.panel).classList.add('active');
+}));
+const fb=document.getElementById('fillbtn'),fm=document.getElementById('fillmsg');
+if(fb){fb.addEventListener('click',()=>{fb.textContent='Filling…';fm.textContent='';setTimeout(()=>{fb.textContent='Fill Application Form';fm.textContent='✓ Form filled — 1 credit used · Undo available'},900)})}
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
 document.querySelectorAll('.tilt').forEach(card=>{
