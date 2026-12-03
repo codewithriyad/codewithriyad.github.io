@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MD RIYAD PARVEZ — Software Developer & Product Builder</title>
+<title>MD RIYAD PARVEZ | Software Developer & Product Builder</title>
 <meta name="description" content="MD RIYAD PARVEZ is a software developer and product builder at Swap Tech, building browser extensions, web automation tools and practical software products.">
 <meta property="og:title" content="MD RIYAD PARVEZ — Software Developer & Product Builder">
 <meta property="og:description" content="Building browser extensions, web automation and practical software products at Swap Tech.">
@@ -11,169 +11,224 @@
 <meta property="og:url" content="https://codewithriyad.github.io/">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 <style>
-  :root{--bg:#060a17;--bg2:#0b1124;--card:rgba(255,255,255,.04);--text:#f3f6ff;--muted:#aab6da;--accent:#7c9bff;--accent2:#3ee6c4;--accent3:#c084fc;--border:rgba(255,255,255,.09);--radius:22px}
+  :root{
+    --ink:#101828; --muted:#5b6b82; --primary:#0f6f5c; --primary2:#12a150; --gold:#c99700; --gold2:#d9a441;
+    --blue:#2563eb; --card:#ffffff; --border:#dce8e0; --mint:#eaf4ef; --cream:#f7f3e8; --tan:#f3e9d2; --bluetint:#e8eef7;
+    --radius:16px; --shadow:0 10px 30px rgba(16,24,40,.07); --shadow2:0 18px 44px rgba(16,24,40,.11);
+  }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-  .bgfx{position:fixed;inset:0;z-index:-2;background:radial-gradient(950px 540px at 88% -8%,rgba(124,155,255,.3),transparent 55%),radial-gradient(780px 470px at -8% 18%,rgba(62,230,196,.17),transparent 52%),radial-gradient(720px 520px at 55% 108%,rgba(192,132,252,.15),transparent 55%),linear-gradient(180deg,var(--bg),var(--bg2))}
-  .gridfx{position:fixed;inset:0;z-index:-1;opacity:.35;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
-  .orb{position:absolute;border-radius:50%;filter:blur(72px);opacity:.5;animation:float 15s ease-in-out infinite}
-  .orb.a{width:350px;height:350px;background:#3550c8;top:-95px;right:6%}
-  .orb.b{width:270px;height:270px;background:#0f766e;top:40%;left:-85px;animation-delay:-5s}
-  .orb.c{width:310px;height:310px;background:#6d28d9;bottom:-115px;right:20%;animation-delay:-9s}
-  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-28px)}}
+  body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--ink);line-height:1.65;overflow-x:hidden;
+    background:
+      radial-gradient(820px 460px at 6% 0%,rgba(18,161,80,.14),transparent 55%),
+      radial-gradient(760px 460px at 96% 12%,rgba(217,164,65,.16),transparent 55%),
+      linear-gradient(115deg,var(--mint),#fbfaf5 55%,var(--cream));
+    background-attachment:fixed}
+  body::before{content:"";position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(15,111,92,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(15,111,92,.05) 1px,transparent 1px);background-size:52px 52px}
   a{color:inherit;text-decoration:none}
-  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
-  header{position:sticky;top:0;z-index:30;backdrop-filter:blur(14px);background:rgba(6,10,23,.72);border-bottom:1px solid var(--border)}
-  nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-  .brand{font-weight:850;letter-spacing:.6px;font-size:1.05rem}
-  .brand span{color:var(--accent2)}
-  .navlinks{display:flex;gap:24px;font-size:.95rem;color:var(--muted)}
-  .navlinks a{position:relative}
-  .navlinks a:hover{color:var(--text)}
-  .navlinks a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:.25s}
+  .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+  header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--border)}
+  #progress{position:absolute;left:0;bottom:-1px;height:3px;width:0;background:linear-gradient(90deg,var(--primary2),var(--gold2));z-index:5}
+  nav{display:flex;align-items:center;justify-content:space-between;padding:13px 0;position:relative}
+  .logo{display:flex;align-items:center;gap:11px;font-weight:850}
+  .mono{width:42px;height:42px;border-radius:50%;background:linear-gradient(140deg,var(--primary2),var(--gold2));color:#fff;display:flex;align-items:center;justify-content:center;font-size:.82rem;font-weight:900;line-height:1;text-align:center;box-shadow:var(--shadow)}
+  .logo small{display:block;font-size:.68rem;color:var(--muted);letter-spacing:1.6px;text-transform:uppercase}
+  .navlinks{display:flex;gap:26px;font-size:.95rem;color:var(--muted);font-weight:600}
+  .navlinks a{position:relative;padding:4px 0}
+  .navlinks a:hover{color:var(--ink)}
+  .navlinks a::after{content:"";position:absolute;left:0;bottom:-2px;height:3px;width:0;border-radius:3px;background:var(--primary2);transition:.25s}
   .navlinks a:hover::after{width:100%}
-  .hero{padding:84px 0 56px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
-  .kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid var(--border);border-radius:999px;color:var(--accent2);font-size:.79rem;letter-spacing:1.8px;text-transform:uppercase;background:rgba(62,230,196,.06)}
-  .kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 12px var(--accent2);animation:pulse 2s infinite}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-  h1{font-size:clamp(2.4rem,5.4vw,3.9rem);line-height:1.08;margin:20px 0 8px;font-weight:880;letter-spacing:-.5px}
-  h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent2) 55%,var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .role{font-size:clamp(1.05rem,2.4vw,1.4rem);font-weight:650}
-  .role .typed{color:var(--accent2)}
-  .caret{display:inline-block;width:2px;height:1.05em;background:var(--accent2);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
-  @keyframes blink{50%{opacity:0}}
-  .lead{color:var(--muted);margin:16px 0 26px;max-width:560px;font-size:1.02rem}
-  .btns{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{padding:13px 25px;border-radius:13px;font-weight:700;font-size:.95rem;border:1px solid var(--border);transition:.22s;background:rgba(255,255,255,.03)}
-  .btn.primary{background:linear-gradient(92deg,var(--accent),#4f6fe8);border:none;color:#fff;box-shadow:0 14px 34px rgba(79,111,232,.38)}
-  .btn:hover{transform:translateY(-3px);border-color:rgba(124,155,255,.55)}
-  .stats{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap}
-  .stat b{display:block;font-size:1.4rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .stat span{color:var(--muted);font-size:.85rem}
-  .window{background:rgba(10,15,32,.88);border:1px solid var(--border);border-radius:16px;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);backdrop-filter:blur(10px)}
-  .winbar{display:flex;align-items:center;gap:8px;padding:11px 14px;background:rgba(255,255,255,.04);border-bottom:1px solid var(--border);font-size:.8rem;color:var(--muted)}
-  .dot{width:11px;height:11px;border-radius:50%}
-  .dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
-  .winbar .title{margin-left:8px;font-family:Consolas,monospace}
-  .code{padding:18px 20px;font-family:Consolas,'Courier New',monospace;font-size:.86rem;line-height:1.75;white-space:pre-wrap;min-height:280px}
-  .code .kw{color:#c084fc}.code .str{color:#3ee6c4}.code .fn{color:#7c9bff}.code .cm{color:#64748b}.code .num{color:#fbbf24}
-  .floatbadge{position:absolute;z-index:5;padding:9px 15px;border-radius:12px;background:rgba(10,15,32,.94);border:1px solid var(--border);font-size:.8rem;font-weight:700;box-shadow:0 16px 36px rgba(0,0,0,.45);animation:float 7s ease-in-out infinite}
-  .hero-right{position:relative}
-  .fb1{top:-16px;right:14px;color:var(--accent2)}
-  .fb2{bottom:86px;left:-10px;color:#fbbf24;animation-delay:-3s}
-  .avatar-row{display:flex;align-items:center;gap:16px;margin-top:22px;background:var(--card);border:1px solid var(--border);border-radius:16px;padding:14px 18px;backdrop-filter:blur(8px)}
-  .avatar-row img{width:58px;height:58px;border-radius:50%;object-fit:cover;border:2px solid var(--accent2)}
-  .avatar-row h3{font-size:1rem}
-  .avatar-row p{color:var(--muted);font-size:.86rem}
-  .marquee{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0;background:rgba(255,255,255,.02)}
-  .marquee-track{display:flex;gap:44px;width:max-content;animation:scroll 26s linear infinite;color:var(--muted);font-weight:650;letter-spacing:1.2px;text-transform:uppercase;font-size:.82rem;white-space:nowrap}
-  .marquee-track b{color:var(--accent2)}
+  .hire{padding:9px 18px;border-radius:999px;background:var(--primary);color:#fff;font-weight:700;font-size:.88rem}
+  .hero{padding:74px 0 34px;display:grid;grid-template-columns:1.12fr .88fr;gap:36px;align-items:center}
+  .eyebrow{display:flex;align-items:center;gap:12px;font-size:.78rem;letter-spacing:2.4px;text-transform:uppercase;color:var(--muted);font-weight:700}
+  .eyebrow::before{content:"";width:34px;height:3px;border-radius:3px;background:var(--gold2)}
+  .avail{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:7px 14px;border-radius:999px;background:#e7f6ee;border:1px solid #bfe6cf;color:var(--primary);font-size:.82rem;font-weight:700}
+  .avail i{width:8px;height:8px;border-radius:50%;background:var(--primary2);box-shadow:0 0 0 4px rgba(18,161,80,.18);animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
+  h1{font-size:clamp(2.7rem,6vw,4.4rem);line-height:1.02;letter-spacing:-1px;font-weight:900;margin:18px 0 6px}
+  h1 .l1{background:linear-gradient(92deg,var(--ink),#7a5a12 55%,var(--primary2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  h1 .l2{background:linear-gradient(92deg,var(--primary2),#7a5a12 60%,var(--ink));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .roles{display:flex;gap:9px;flex-wrap:wrap;margin:16px 0}
+  .role{padding:7px 15px;border-radius:999px;background:#fff;border:1px solid var(--border);font-size:.86rem;font-weight:700;box-shadow:var(--shadow)}
+  .lead{color:var(--muted);font-size:1.05rem;max-width:560px;margin-bottom:24px}
+  .btns{display:flex;gap:13px;flex-wrap:wrap}
+  .btn{padding:13px 26px;border-radius:999px;font-weight:750;font-size:.95rem;border:1px solid var(--border);background:#fff;transition:.2s;box-shadow:var(--shadow)}
+  .btn.primary{background:var(--primary);color:#fff;border-color:transparent}
+  .btn:hover{transform:translateY(-2px);box-shadow:var(--shadow2)}
+  .hero-visual{position:relative;text-align:center}
+  .blob{width:min(360px,86%);aspect-ratio:1;margin:0 auto;border-radius:46% 54% 52% 48%/48% 44% 56% 52%;background:linear-gradient(150deg,#dff3e7,#fdf3d8);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow2);animation:blob 9s ease-in-out infinite}
+  @keyframes blob{0%,100%{border-radius:46% 54% 52% 48%/48% 44% 56% 52%}50%{border-radius:54% 46% 44% 56%/52% 56% 44% 48%}}
+  .blob img{width:68%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid #fff;box-shadow:var(--shadow2)}
+  .chip-float{position:absolute;padding:9px 15px;border-radius:999px;background:#fff;border:1px solid var(--border);font-size:.8rem;font-weight:750;box-shadow:var(--shadow2);animation:floaty 6s ease-in-out infinite}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+  .cf1{top:6%;right:2%}
+  .cf2{bottom:10%;left:0;animation-delay:-2s}
+  .cf3{bottom:-8px;right:10%;animation-delay:-4s}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--border);border-bottom:1px solid var(--border);margin:34px 0 0}
+  .stat{padding:20px 14px;text-align:center}
+  .stat+.stat{border-left:1px solid var(--border)}
+  .stat b{display:block;font-size:1.7rem;font-weight:900}
+  .stat span{color:var(--muted);font-size:.84rem}
+  .timeline-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow2);padding:18px 20px 14px;margin:26px 0 8px;position:relative;overflow:hidden}
+  .tl-head{display:flex;justify-content:space-between;font-family:Consolas,monospace;font-size:.76rem;color:var(--muted);margin-bottom:10px}
+  .ruler{position:relative;height:18px;border-bottom:1px solid var(--border);font-family:Consolas,monospace;font-size:.66rem;color:var(--muted)}
+  .ruler span{position:absolute;top:0}
+  .tracks{position:relative;margin-top:8px}
+  .track{display:grid;grid-template-columns:44px 1fr;gap:10px;align-items:center;margin:7px 0}
+  .track .tid{font-family:Consolas,monospace;font-size:.72rem;color:var(--muted);font-weight:700}
+  .lane{position:relative;height:30px}
+  .clip{position:absolute;top:2px;height:26px;border-radius:6px;border:1px solid;display:flex;align-items:center;padding:0 8px;font-family:Consolas,monospace;font-size:.64rem;white-space:nowrap;overflow:hidden}
+  .clip.tan{background:var(--tan);border-color:#e3cf9e;color:#7a5a12}
+  .clip.mint{background:#d9f0e2;border-color:#a9d8bc;color:#0f6f5c}
+  .clip.blue{background:var(--bluetint);border-color:#c3d2ea;color:#33507e}
+  .clip.gold{background:#f7ecd2;border-color:#e8d29a;color:#7a5a12}
+  .playhead{position:absolute;top:0;bottom:0;width:2px;background:var(--gold);z-index:3;animation:sweep 7s linear infinite}
+  .playhead::before{content:"";position:absolute;top:-2px;left:-5px;border:6px solid transparent;border-top:8px solid var(--gold)}
+  @keyframes sweep{from{left:54px}to{left:calc(100% - 6px)}}
+  .legend{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:.78rem;color:var(--muted)}
+  .legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.12)}
+  .ticker{overflow:hidden;padding:20px 0 6px}
+  .ticker-track{display:flex;gap:34px;width:max-content;animation:scroll 24s linear infinite;font-size:2.1rem;font-weight:900;letter-spacing:.5px;white-space:nowrap}
+  .ticker-track .solid{color:var(--ink)}
+  .ticker-track .outline{color:transparent;-webkit-text-stroke:1.6px var(--primary)}
+  .ticker-track .dotsep{color:var(--gold2);font-size:1.1rem;align-self:center}
   @keyframes scroll{to{transform:translateX(-50%)}}
-  section{padding:60px 0;scroll-margin-top:84px}
-  .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
-  .sec-head .no{color:var(--accent2);font-weight:800;font-size:.95rem}
-  h2{font-size:1.9rem;font-weight:830}
-  .sub{color:var(--muted);margin-bottom:28px;max-width:670px}
-  .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:20px}
-  .tab{padding:10px 18px;border-radius:999px;border:1px solid var(--border);background:rgba(255,255,255,.03);color:var(--muted);font-weight:700;font-size:.88rem;cursor:pointer;transition:.2s}
-  .tab.active{background:linear-gradient(92deg,var(--accent),#4f6fe8);color:#fff;border-color:transparent}
-  .tab:hover{color:var(--text)}
-  .panel{display:none}
-  .panel.active{display:block;animation:fade .4s ease}
-  @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-  .mock-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:start}
-  .mock-note{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;backdrop-filter:blur(8px)}
-  .mock-note h3{margin-bottom:8px}
-  .mock-note p{color:var(--muted);font-size:.95rem}
-  .mock-note ul{list-style:none;margin-top:12px;color:var(--muted);font-size:.93rem}
-  .mock-note li{padding:4px 0 4px 24px;position:relative}
-  .mock-note li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
-  .popup{padding:20px}
-  .popup .phead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
-  .popup .phead b{font-size:.95rem}
-  .credit{background:linear-gradient(92deg,rgba(124,155,255,.2),rgba(62,230,196,.14));border:1px solid rgba(124,155,255,.35);border-radius:12px;padding:12px 14px;display:flex;justify-content:space-between;margin-bottom:12px;font-size:.9rem}
-  .field{background:rgba(255,255,255,.05);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-bottom:9px;font-size:.86rem;color:var(--muted);display:flex;justify-content:space-between}
-  .field b{color:var(--text)}
-  .fillbtn{width:100%;padding:12px;border:none;border-radius:11px;background:linear-gradient(92deg,var(--accent),#4f6fe8);color:#fff;font-weight:800;cursor:pointer;margin-top:6px}
-  .dash{padding:20px}
-  .dashrow{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:.9rem}
-  .dashrow span{color:var(--muted)}
-  .bars{display:flex;align-items:flex-end;gap:8px;height:90px;margin-top:16px}
-  .bar{flex:1;border-radius:6px 6px 0 0;background:linear-gradient(180deg,var(--accent2),var(--accent));animation:grow 1.2s ease both}
+  section{padding:74px 0;scroll-margin-top:88px}
+  h2{font-size:2.3rem;font-weight:900;letter-spacing:-.4px}
+  .h2bar{width:52px;height:5px;border-radius:4px;background:linear-gradient(90deg,var(--primary2),var(--gold2));margin:12px 0 14px}
+  .sub{color:var(--muted);margin-bottom:30px;max-width:680px}
+  .mock-card{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:.22s}
+  .mock-card:hover{border-color:#9fd4b6;box-shadow:var(--shadow2)}
+  .mock-body{border-bottom:1px solid var(--border)}
+  .mock-foot{display:flex;justify-content:space-between;align-items:center;padding:16px 20px}
+  .mock-foot h3{font-size:1.15rem}
+  .mock-foot .cat{font-size:.7rem;letter-spacing:1.8px;text-transform:uppercase;color:var(--gold);font-weight:800}
+  .mock-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:22px}
+  .winbar{display:flex;align-items:center;gap:7px;padding:10px 14px;font-size:.78rem;font-family:Consolas,monospace}
+  .dot{width:10px;height:10px;border-radius:50%}
+  .dot.r{background:#ff5f57}.dot.y{background:#febc2e}.dot.g{background:#28c840}
+  .ide{background:#1e1e2e;color:#cdd6f4}
+  .ide .winbar{background:#181825;color:#a6adc8;border-bottom:1px solid #313244}
+  .ide-main{display:grid;grid-template-columns:150px 1fr;min-height:250px}
+  .ide-side{background:#181825;padding:12px;font-size:.74rem;color:#a6adc8;border-right:1px solid #313244}
+  .ide-side div{padding:4px 6px;border-radius:5px}
+  .ide-side .on{background:#313244;color:#cdd6f4}
+  .ide-code{padding:14px 16px;font-family:Consolas,monospace;font-size:.8rem;line-height:1.75;white-space:pre-wrap}
+  .ide-code .kw{color:#cba6f7}.ide-code .str{color:#a6e3a1}.ide-code .fn{color:#89b4fa}.ide-code .cm{color:#6c7086}.ide-code .num{color:#fab387}
+  .ide-term{border-top:1px solid #313244;padding:10px 16px;font-family:Consolas,monospace;font-size:.76rem;color:#a6e3a1;background:#11111b}
+  .browser-mock{background:#f8fafc}
+  .browser-mock .winbar{background:#eef2f7;color:#64748b;border-bottom:1px solid #e2e8f0}
+  .addr{flex:1;background:#fff;border:1px solid #e2e8f0;border-radius:999px;padding:3px 12px;font-size:.72rem}
+  .popup{max-width:300px;margin:18px auto;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow2);padding:16px}
+  .popup .phead{display:flex;justify-content:space-between;align-items:center;margin-bottom:11px;font-size:.9rem}
+  .credit{background:#e7f6ee;border:1px solid #bfe6cf;border-radius:10px;padding:9px 12px;display:flex;justify-content:space-between;margin-bottom:9px;font-size:.86rem}
+  .field{background:#f8fafc;border:1px solid #e2e8f0;border-radius:9px;padding:8px 11px;margin-bottom:7px;font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between}
+  .field b{color:var(--ink)}
+  .fillbtn{width:100%;padding:11px;border:none;border-radius:10px;background:var(--primary);color:#fff;font-weight:800;cursor:pointer;margin-top:4px}
+  .dash{background:#fbfdfc;padding:16px}
+  .kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+  .kpi{background:#fff;border:1px solid var(--border);border-radius:10px;padding:10px;text-align:center}
+  .kpi b{display:block;font-size:1.05rem}
+  .kpi span{font-size:.68rem;color:var(--muted)}
+  .chart{display:flex;align-items:flex-end;gap:7px;height:84px;background:#fff;border:1px solid var(--border);border-radius:10px;padding:12px}
+  .bar{flex:1;border-radius:5px 5px 0 0;background:linear-gradient(180deg,#bcd3f5,#7aa5e8);animation:grow 1.2s ease both}
+  .bar.hl{background:linear-gradient(180deg,var(--gold2),var(--gold))}
   @keyframes grow{from{height:8%}to{height:var(--h)}}
-  .chat{padding:18px;display:flex;flex-direction:column;gap:10px}
-  .msg{max-width:82%;padding:10px 14px;border-radius:14px;font-size:.88rem}
-  .msg.in{background:rgba(255,255,255,.07);align-self:flex-start;border-bottom-left-radius:4px}
-  .msg.out{background:linear-gradient(92deg,var(--accent),#4f6fe8);align-self:flex-end;border-bottom-right-radius:4px}
-  .msg small{display:block;opacity:.65;font-size:.7rem;margin-top:3px;text-align:right}
-  .term{padding:18px 20px;font-family:Consolas,monospace;font-size:.84rem;line-height:1.8;color:#a5f3c8;white-space:pre-wrap}
-  .term .dim{color:#64748b}
-  .spotlight{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;background:linear-gradient(150deg,rgba(124,155,255,.14),rgba(62,230,196,.06));border:1px solid rgba(124,155,255,.3);border-radius:26px;padding:32px;backdrop-filter:blur(8px)}
-  .spotlight h3{font-size:1.5rem;margin:10px 0}
-  .spotlight p{color:var(--muted)}
-  .spotlight ul{list-style:none;margin-top:14px;color:var(--muted)}
-  .spotlight li{padding:5px 0 5px 26px;position:relative}
-  .spotlight li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
-  .spotlight .panelbox{background:rgba(6,10,23,.55);border:1px solid var(--border);border-radius:18px;padding:22px;align-self:center}
-  .spotlight .panelbox div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:.93rem}
-  .spotlight .panelbox div:last-child{border-bottom:none}
-  .spotlight .panelbox span{color:var(--muted)}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-  .card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;backdrop-filter:blur(8px);transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden;transform-style:preserve-3d;will-change:transform}
-  .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));opacity:0;transition:.25s}
-  .card::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(124,155,255,.22),transparent 65%);top:var(--my,-80px);left:var(--mx,-80px);transform:translate(-50%,-50%);pointer-events:none;opacity:0;transition:opacity .25s}
-  .card:hover{border-color:rgba(124,155,255,.5);box-shadow:0 24px 50px rgba(0,0,0,.4)}
-  .card:hover::before,.card:hover::after{opacity:1}
-  .tag{display:inline-block;font-size:.7rem;letter-spacing:1.3px;text-transform:uppercase;color:var(--accent2);border:1px solid rgba(62,230,196,.35);padding:3px 10px;border-radius:999px;margin-bottom:13px;background:rgba(62,230,196,.05)}
-  .tag.fork{color:var(--muted);border-color:var(--border);background:transparent}
-  .card h3{font-size:1.18rem;margin-bottom:8px}
-  .card p{color:var(--muted);font-size:.95rem}
-  .tech{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
-  .tech span{font-size:.74rem;padding:4px 10px;border-radius:999px;background:rgba(124,155,255,.1);color:#c7d4ff;border:1px solid rgba(124,155,255,.22)}
-  .card a.more{display:inline-block;margin-top:16px;color:var(--accent);font-weight:700;font-size:.9rem}
-  .card a.more:hover{color:var(--accent2)}
-  .about{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:30px;backdrop-filter:blur(8px)}
-  .about p{color:var(--muted)}
-  .about p+p{margin-top:13px}
-  .about b{color:var(--text)}
-  .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-  .svc .icon{font-size:1.7rem;margin-bottom:12px}
-  .process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
-  .step{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;backdrop-filter:blur(8px)}
-  .step .n{font-size:2rem;font-weight:880;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .step h3{margin:8px 0 6px;font-size:1.05rem}
-  .step p{color:var(--muted);font-size:.92rem}
-  .layers{display:flex;flex-direction:column;gap:10px}
-  .layer{display:grid;grid-template-columns:52px 1fr auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:13px 16px;backdrop-filter:blur(8px);transition:.2s}
-  .layer:hover{border-color:rgba(62,230,196,.45);transform:translateX(4px)}
-  .layer .lid{font-family:Consolas,monospace;font-weight:800;color:var(--accent2);background:rgba(62,230,196,.08);border:1px solid rgba(62,230,196,.3);border-radius:9px;text-align:center;padding:6px 0}
-  .layer b{font-size:.95rem}
-  .layer span{color:var(--muted);font-size:.85rem}
-  .ghstats{display:flex;gap:16px;flex-wrap:wrap;justify-content:center}
-  .ghstats img{max-width:100%;border-radius:14px}
-  .contact{text-align:center;background:linear-gradient(160deg,rgba(124,155,255,.13),rgba(62,230,196,.07));border:1px solid var(--border);border-radius:26px;padding:48px 24px;backdrop-filter:blur(8px)}
-  footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:.9rem;text-align:center}
-  .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .sales{margin-top:12px;font-size:.8rem}
+  .sales div{display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px dashed var(--border)}
+  .sales span{color:var(--muted)}
+  .chatmock{background:#0f172a;color:#e2e8f0}
+  .chatmock .winbar{background:#1e293b;color:#cbd5e1;border-bottom:1px solid #334155}
+  .chat{padding:16px;display:flex;flex-direction:column;gap:9px;min-height:230px}
+  .msg{max-width:84%;padding:9px 13px;border-radius:14px;font-size:.84rem}
+  .msg.in{background:#334155;align-self:flex-start;border-bottom-left-radius:4px}
+  .msg.out{background:#128c4b;align-self:flex-end;border-bottom-right-radius:4px}
+  .msg small{display:block;opacity:.65;font-size:.66rem;margin-top:2px;text-align:right}
+  .typing{display:inline-flex;gap:4px;background:#334155;padding:9px 12px;border-radius:14px;align-self:flex-start}
+  .typing i{width:6px;height:6px;border-radius:50%;background:#cbd5e1;animation:tp 1.2s infinite}
+  .typing i:nth-child(2){animation-delay:.2s}.typing i:nth-child(3){animation-delay:.4s}
+  @keyframes tp{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-4px);opacity:1}}
+  .gh-mock{background:#fff}
+  .gh-mock .winbar{background:#f6f8fa;color:#57606a;border-bottom:1px solid #d8dee4}
+  .gh-body{padding:16px;font-size:.84rem}
+  .gh-repo{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+  .gh-repo b{color:#0969da}
+  .gh-pill{font-size:.68rem;border:1px solid #d8dee4;border-radius:999px;padding:2px 9px;color:#57606a}
+  .gh-file{display:flex;justify-content:space-between;padding:7px 2px;border-bottom:1px solid #eaeef2;color:#57606a}
+  .gh-rel{margin-top:12px;background:#e7f6ee;border:1px solid #bfe6cf;border-radius:10px;padding:10px 12px;display:flex;justify-content:space-between}
+  .proj-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  .proj{background:#fff;border:1px solid var(--border);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.22s}
+  .proj:hover{border-color:#9fd4b6;box-shadow:var(--shadow2)}
+  .thumb{aspect-ratio:16/8.2;position:relative;display:flex;align-items:center;justify-content:center;color:#fff}
+  .thumb .badge{position:absolute;top:12px;left:12px;background:rgba(16,24,40,.72);color:#fff;font-size:.7rem;font-weight:700;padding:5px 11px;border-radius:999px}
+  .thumb .play{width:52px;height:52px;border-radius:50%;background:var(--primary2);display:flex;align-items:center;justify-content:center;font-size:1.15rem;box-shadow:var(--shadow2)}
+  .thumb .big{font-size:2.6rem;font-weight:900;letter-spacing:-1px;opacity:.92}
+  .t1{background:linear-gradient(135deg,#0f6f5c,#12a150)}
+  .t2{background:linear-gradient(135deg,#1d4ed8,#38bdf8)}
+  .t3{background:linear-gradient(135deg,#7c3aed,#c084fc)}
+  .t4{background:linear-gradient(135deg,#b45309,#f59e0b)}
+  .t5{background:linear-gradient(135deg,#0f766e,#2dd4bf)}
+  .proj-body{padding:18px 20px}
+  .proj-body h3{font-size:1.12rem;margin-bottom:5px}
+  .meta{color:var(--muted);font-size:.84rem;margin-bottom:9px}
+  .proj-body p{color:var(--muted);font-size:.92rem}
+  .plink{display:inline-block;margin-top:11px;color:var(--primary);font-weight:800;font-size:.9rem}
+  .plink:hover{color:var(--primary2)}
+  .seeall{display:block;width:fit-content;margin:26px auto 0;padding:12px 30px;border-radius:999px;border:1.5px solid var(--primary);color:var(--primary);font-weight:800;background:#fff}
+  .journey{position:relative;margin-left:10px;padding-left:34px}
+  .journey::before{content:"";position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--primary2),var(--gold2))}
+  .jitem{position:relative;background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);padding:20px 22px;margin-bottom:18px}
+  .jitem::before{content:"";position:absolute;left:-33px;top:24px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--primary2)}
+  .jitem .yr{position:absolute;right:20px;top:14px;font-size:1.7rem;font-weight:900;color:#e3ead9}
+  .jitem .pill{display:inline-block;font-size:.68rem;letter-spacing:1.4px;text-transform:uppercase;border:1px solid #bfe6cf;color:var(--primary);border-radius:999px;padding:3px 10px;font-weight:800;margin-bottom:8px;background:#e7f6ee}
+  .jitem h3{font-size:1.1rem}
+  .jitem .org{color:var(--muted);font-size:.88rem;margin-bottom:5px}
+  .jitem p{color:var(--muted);font-size:.93rem;max-width:78%}
+  .goals{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .goal{background:#fff;border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);padding:24px;transition:.22s}
+  .goal:hover{border-color:#9fd4b6;box-shadow:var(--shadow2)}
+  .tile{width:46px;height:46px;border-radius:10px;background:#e7f6ee;border:1px solid #bfe6cf;display:flex;align-items:center;justify-content:center;font-size:1.25rem;margin-bottom:13px}
+  .goal h3{font-size:1.08rem;margin-bottom:6px}
+  .goal p{color:var(--muted);font-size:.92rem}
+  .socials{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .social{display:flex;gap:13px;align-items:center;background:#fff;border:1px solid var(--border);border-radius:14px;padding:15px 17px;box-shadow:var(--shadow);transition:.2s}
+  .social:hover{border-color:#9fd4b6;transform:translateY(-2px)}
+  .sicon{width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:900;flex:none}
+  .social b{display:block;font-size:.95rem}
+  .social span{color:var(--muted);font-size:.8rem}
+  .about-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px;align-items:start}
+  .about-text p{color:var(--muted);margin-bottom:14px;font-size:1.01rem}
+  .about-text b{color:var(--ink)}
+  .glance{background:#fff;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+  .glance .eyebrow{margin-bottom:14px}
+  .gblock{padding:13px 0;border-top:1px dashed var(--border)}
+  .gblock:first-of-type{border-top:none;padding-top:2px}
+  .gblock h3{font-size:1rem;margin-bottom:4px}
+  .gblock p{color:var(--muted);font-size:.9rem}
+  .contact{text-align:center;background:#fff;border:1px solid var(--border);border-radius:20px;box-shadow:var(--shadow2);padding:48px 24px}
+  footer{padding:30px 0 40px;text-align:center;color:var(--muted);font-size:.88rem}
+  #topbtn{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow2);opacity:0;pointer-events:none;transition:.25s;z-index:50}
+  #topbtn.show{opacity:1;pointer-events:auto}
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
   .reveal.in{opacity:1;transform:none}
-  @media(max-width:900px){.hero{grid-template-columns:1fr;padding-top:56px}.navlinks{display:none}.spotlight{grid-template-columns:1fr}.mock-grid{grid-template-columns:1fr}.fb2{left:4px}}
+  @media(max-width:920px){.hero{grid-template-columns:1fr}.mock-grid,.proj-grid,.goals,.about-grid{grid-template-columns:1fr}.socials{grid-template-columns:1fr 1fr}.navlinks{display:none}.stats{grid-template-columns:1fr 1fr}.stat:nth-child(3){border-left:none}.jitem p{max-width:100%}}
+  @media(max-width:560px){.socials{grid-template-columns:1fr}.kpis{grid-template-columns:1fr 1fr}.ide-main{grid-template-columns:1fr}.ide-side{display:none}}
 </style>
 </head>
 <body>
-<div class="bgfx"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
-<div class="gridfx"></div>
 <header>
+  <div id="progress"></div>
   <div class="wrap">
     <nav>
-      <div class="brand">CODEWITHRIYAD<span>.</span></div>
+      <div class="logo"><span class="mono">MR<br>P</span><span>MD RIYAD PARVEZ<small>Software Developer</small></span></div>
       <div class="navlinks">
-        <a href="#workstation">Workstation</a>
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#services">Services</a>
         <a href="#skills">Skills</a>
-        <a href="#contact">Contact</a>
+        <a href="#projects">Projects</a>
+        <a href="#journey">Journey</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
       </div>
+      <a class="hire" href="#contact">Let's Talk</a>
     </nav>
   </div>
 </header>
@@ -181,340 +236,307 @@
 <main class="wrap">
   <div class="hero">
     <div>
-      <span class="kicker"><i></i>Software Developer · Product Builder</span>
-      <h1>Hi, I'm <span class="grad">MD RIYAD PARVEZ</span></h1>
-      <p class="role">I build <span class="typed" id="typed"></span><span class="caret"></span></p>
-      <p class="lead">Developer behind <b>Swap Tech</b> — I design and ship complete software products: browser extensions, web automation, desktop &amp; mobile utilities, and server-side systems with licensing, payments and support built in.</p>
+      <div class="eyebrow">Santhia Bazar, Pabna, Bangladesh</div>
+      <span class="avail"><i></i>Building products @ Swap Tech</span>
+      <h1><span class="l1">MD RIYAD</span><br><span class="l2">PARVEZ</span></h1>
+      <div class="roles">
+        <span class="role">Software Developer</span>
+        <span class="role">Product Builder</span>
+        <span class="role">Automation Specialist</span>
+      </div>
+      <p class="lead">I build complete software products people actually use — browser extensions, web automation and server-side systems with licensing, payments and support built in.</p>
       <div class="btns">
         <a class="btn primary" href="#projects">View My Work</a>
-        <a class="btn" href="https://github.com/codewithriyad" target="_blank" rel="noopener">GitHub Profile</a>
-      </div>
-      <div class="stats">
-        <div class="stat"><b>Chrome + Firefox</b><span>Extension platforms</span></div>
-        <div class="stat"><b>End-to-End</b><span>Build · Ship · Support</span></div>
-        <div class="stat"><b>Real Products</b><span>Used by real customers</span></div>
-      </div>
-      <div class="avatar-row">
-        <img src="https://avatars.githubusercontent.com/u/209291357?v=4" alt="MD RIYAD PARVEZ">
-        <div><h3>MD RIYAD PARVEZ</h3><p>Software Developer @ Swap Tech · 📍 Santhia Bazar, Pabna, Bangladesh</p></div>
+        <a class="btn" href="https://github.com/codewithriyad" target="_blank" rel="noopener">GitHub ↗</a>
       </div>
     </div>
-    <div class="hero-right">
-      <div class="floatbadge fb1">🧩 Chrome · Firefox</div>
-      <div class="floatbadge fb2">💳 bKash Payments</div>
-      <div class="window">
-        <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">riyad@swaptech: ~/products</span></div>
-        <div class="code" id="codebox"></div>
-      </div>
+    <div class="hero-visual">
+      <div class="blob"><img src="https://avatars.githubusercontent.com/u/209291357?v=4" alt="MD RIYAD PARVEZ"></div>
+      <span class="chip-float cf1">🧩 Chrome · Firefox</span>
+      <span class="chip-float cf2">💳 bKash Payments</span>
+      <span class="chip-float cf3">🚀 Products Shipped</span>
     </div>
   </div>
-</main>
 
-<div class="marquee"><div class="marquee-track">
-  <span>Browser Extensions</span><b>✦</b><span>Web Automation</span><b>✦</b><span>Python</span><b>✦</b><span>JavaScript</span><b>✦</b><span>PHP</span><b>✦</b><span>Payment Systems</span><b>✦</b><span>Telegram Bots</span><b>✦</b><span>Linux Servers</span><b>✦</b>
-  <span>Browser Extensions</span><b>✦</b><span>Web Automation</span><b>✦</b><span>Python</span><b>✦</b><span>JavaScript</span><b>✦</b><span>PHP</span><b>✦</b><span>Payment Systems</span><b>✦</b><span>Telegram Bots</span><b>✦</b><span>Linux Servers</span><b>✦</b>
-</div></div>
+  <div class="stats">
+    <div class="stat"><b>v2.2.3</b><span>Latest flagship release</span></div>
+    <div class="stat"><b>5+</b><span>Featured projects</span></div>
+    <div class="stat"><b>2</b><span>Browser platforms</span></div>
+    <div class="stat"><b>100%</b><span>End-to-end delivery</span></div>
+  </div>
 
-<main class="wrap">
-  <section id="workstation" class="reveal">
-    <div class="sec-head"><span class="no">01</span><h2>Inside My Workstation</h2></div>
-    <p class="sub">Not just code — complete product systems. Explore the tools I build and run every day.</p>
-    <div class="tabs">
-      <button class="tab active" data-panel="p-ext">🧩 Extension</button>
-      <button class="tab" data-panel="p-admin">📊 Admin Panel</button>
-      <button class="tab" data-panel="p-support">💬 Support</button>
-      <button class="tab" data-panel="p-deploy">🚀 Deploy</button>
+  <div class="timeline-card">
+    <div class="tl-head"><span>Sequence: Product Pipeline</span><span>60 fps · Swap Tech</span></div>
+    <div class="ruler"><span style="left:54px">00:00</span><span style="left:30%">00:05</span><span style="left:55%">00:10</span><span style="left:80%">00:15</span></div>
+    <div class="tracks">
+      <div class="playhead"></div>
+      <div class="track"><span class="tid">EXT</span><div class="lane">
+        <span class="clip tan" style="left:0;width:26%">auto-filler.tsx</span>
+        <span class="clip tan" style="left:28%;width:22%">popup-ui</span>
+        <span class="clip tan" style="left:52%;width:30%">pdf-import</span>
+      </div></div>
+      <div class="track"><span class="tid">WEB</span><div class="lane">
+        <span class="clip mint" style="left:4%;width:30%">license-api.php</span>
+        <span class="clip mint" style="left:36%;width:24%">credits</span>
+        <span class="clip mint" style="left:62%;width:26%">admin-panel</span>
+      </div></div>
+      <div class="track"><span class="tid">PAY</span><div class="lane">
+        <span class="clip blue" style="left:8%;width:24%">bkash-checkout</span>
+        <span class="clip blue" style="left:34%;width:20%">nagad</span>
+        <span class="clip blue" style="left:56%;width:28%">key-delivery</span>
+      </div></div>
+      <div class="track"><span class="tid">SRV</span><div class="lane">
+        <span class="clip gold" style="left:2%;width:28%">linux-deploy</span>
+        <span class="clip gold" style="left:32%;width:26%">telegram-bot</span>
+        <span class="clip gold" style="left:60%;width:24%">auto-update</span>
+      </div></div>
+    </div>
+    <div class="legend">
+      <span><i style="background:var(--tan)"></i>EXT — Extensions</span>
+      <span><i style="background:#d9f0e2"></i>WEB — Web Systems</span>
+      <span><i style="background:var(--bluetint)"></i>PAY — Payments</span>
+      <span><i style="background:#f7ecd2"></i>SRV — Servers &amp; Bots</span>
+    </div>
+  </div>
+
+  <div class="ticker"><div class="ticker-track">
+    <span class="solid">EXTENSIONS</span><span class="dotsep">●</span><span class="outline">AUTOMATION</span><span class="dotsep">●</span><span class="solid">PRODUCTS</span><span class="dotsep">●</span><span class="outline">PAYMENTS</span><span class="dotsep">●</span><span class="solid">SUPPORT</span><span class="dotsep">●</span>
+    <span class="solid">EXTENSIONS</span><span class="dotsep">●</span><span class="outline">AUTOMATION</span><span class="dotsep">●</span><span class="solid">PRODUCTS</span><span class="dotsep">●</span><span class="outline">PAYMENTS</span><span class="dotsep">●</span><span class="solid">SUPPORT</span><span class="dotsep">●</span>
+  </div></div>
+
+  <section id="skills" class="reveal">
+    <h2>Skills</h2><div class="h2bar"></div>
+    <p class="sub">The tools I work in every day — shown the way I actually use them.</p>
+
+    <div class="mock-card">
+      <div class="mock-body ide">
+        <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span style="margin-left:8px">VS Code — autofiller.ts · <span id="tc">00:00:00:00</span></span></div>
+        <div class="ide-main">
+          <div class="ide-side">
+            <div>📁 src</div><div class="on">📄 autofiller.ts</div><div>📄 popup.tsx</div><div>📄 license.ts</div><div>📄 pdf-import.ts</div><div>📁 api</div><div>📄 payments.php</div><div>📄 trial.php</div>
+          </div>
+          <div class="ide-code"><span class="cm">// ST TeleTalk Job Auto-Filler</span>
+<span class="kw">const</span> developer = {
+  name: <span class="str">"MD RIYAD PARVEZ"</span>,
+  stack: [<span class="str">"Python"</span>, <span class="str">"TypeScript"</span>, <span class="str">"PHP"</span>],
+  flagship: <span class="str">"Job Auto-Filler"</span>,
+  credits: <span class="num">25</span>, ships: <span class="kw">true</span>
+};
+
+<span class="kw">function</span> <span class="fn">buildProduct</span>(idea) {
+  <span class="kw">return</span> design(idea)
+    .<span class="fn">develop</span>().<span class="fn">addLicensing</span>()
+    .<span class="fn">addPayments</span>(<span class="str">"bKash"</span>).<span class="fn">launch</span>();
+}</div>
+        </div>
+        <div class="ide-term">$ npm run build → ✓ tests passed · dist ready · 🚀 shipped</div>
+      </div>
+      <div class="mock-foot"><h3>Development</h3><span class="cat">Code · Build · Ship</span></div>
     </div>
 
-    <div class="panel active" id="p-ext">
-      <div class="mock-grid">
-        <div class="window">
-          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">ST TeleTalk Job Auto-Filler</span></div>
+    <div class="mock-grid">
+      <div class="mock-card">
+        <div class="mock-body browser-mock">
+          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="addr">🔒 teletalk.com.bd — application form</span></div>
           <div class="popup">
-            <div class="phead"><b>🧩 Auto-Filler</b><span style="color:var(--accent2);font-size:.8rem">● Active</span></div>
+            <div class="phead"><b>🧩 Auto-Filler</b><span style="color:var(--primary2);font-size:.76rem;font-weight:800">● Active</span></div>
             <div class="credit"><span>Credits</span><b>25</b></div>
             <div class="field"><span>Applicant</span><b>MD RIYAD PARVEZ</b></div>
-            <div class="field"><span>Mobile</span><b>01XXXXXXXXX</b></div>
             <div class="field"><span>SSC · HSC · Graduation</span><b>Ready ✓</b></div>
             <button class="fillbtn" id="fillbtn">Fill Application Form</button>
-            <p id="fillmsg" style="text-align:center;color:var(--accent2);font-size:.85rem;margin-top:10px;min-height:1.2em"></p>
+            <p id="fillmsg" style="text-align:center;color:var(--primary);font-size:.8rem;margin-top:8px;min-height:1.1em"></p>
           </div>
         </div>
-        <div class="mock-note">
-          <h3>The Extension Experience</h3>
-          <p>Job applicants fill a full Teletalk application form in seconds — accurately, with one click.</p>
-          <ul>
-            <li>5 free trial credits for every new user</li>
-            <li>Device-bound license activation</li>
-            <li>PDF import of previous applications</li>
-            <li>Undo fill &amp; fill report built in</li>
-          </ul>
-        </div>
+        <div class="mock-foot"><h3>Browser Extensions</h3><span class="cat">Chrome · Firefox</span></div>
       </div>
-    </div>
 
-    <div class="panel" id="p-admin">
-      <div class="mock-grid">
-        <div class="window">
-          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Swap Tech Admin</span></div>
-          <div class="dash">
-            <div class="dashrow"><span>Active licenses</span><b>Live</b></div>
-            <div class="dashrow"><span>Payments</span><b>bKash · Nagad · Rocket</b></div>
-            <div class="dashrow"><span>Support tickets</span><b>Telegram-connected</b></div>
-            <div class="dashrow"><span>Branding</span><b>Server-driven</b></div>
-            <div class="bars">
-              <div class="bar" style="--h:45%"></div><div class="bar" style="--h:65%"></div><div class="bar" style="--h:55%"></div><div class="bar" style="--h:80%"></div><div class="bar" style="--h:70%"></div><div class="bar" style="--h:95%"></div><div class="bar" style="--h:85%"></div>
-            </div>
+      <div class="mock-card">
+        <div class="mock-body dash">
+          <div class="kpis">
+            <div class="kpi"><b>Live</b><span>Licenses</span></div>
+            <div class="kpi"><b>4</b><span>Pay methods</span></div>
+            <div class="kpi"><b>24h</b><span>Free refill</span></div>
+            <div class="kpi"><b>5</b><span>Free credits</span></div>
+          </div>
+          <div class="chart">
+            <div class="bar" style="--h:45%"></div><div class="bar" style="--h:62%"></div><div class="bar" style="--h:52%"></div><div class="bar hl" style="--h:82%"></div><div class="bar" style="--h:70%"></div><div class="bar" style="--h:95%"></div><div class="bar" style="--h:86%"></div>
+          </div>
+          <div class="sales">
+            <div><span>50 Credits pack</span><b>৳140 · bKash ✓</b></div>
+            <div><span>Unlimited Monthly</span><b>৳399 · Nagad ✓</b></div>
+            <div><span>20 Credits pack</span><b>৳60 · Rocket ✓</b></div>
           </div>
         </div>
-        <div class="mock-note">
-          <h3>The Business Behind the Product</h3>
-          <p>Every product I ship comes with the full system to sell and support it.</p>
-          <ul>
-            <li>License &amp; credit management</li>
-            <li>Automatic bKash payment verification</li>
-            <li>Per-user data isolation</li>
-            <li>Audit log, backup &amp; expiry tracking</li>
-          </ul>
-        </div>
+        <div class="mock-foot"><h3>Product Systems</h3><span class="cat">Licensing · Payments</span></div>
       </div>
-    </div>
 
-    <div class="panel" id="p-support">
-      <div class="mock-grid">
-        <div class="window">
-          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">Support — Telegram</span></div>
+      <div class="mock-card">
+        <div class="mock-body chatmock">
+          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span style="margin-left:8px">Swap Tech Support · online</span></div>
           <div class="chat">
             <div class="msg in">ভাই, license key টা হারিয়ে ফেলেছি 😟<small>10:42</small></div>
-            <div class="msg out">চিন্তা নেই! আপনার payment mobile number দিয়ে Key Check page থেকে active key দেখতে পারবেন 👍<small>10:43 ✓✓</small></div>
+            <div class="msg out">চিন্তা নেই! payment mobile number দিয়ে Key Check page থেকে active key দেখতে পারবেন 👍<small>10:43 ✓✓</small></div>
             <div class="msg in">পেয়ে গেছি, ধন্যবাদ! 🔥<small>10:44</small></div>
+            <span class="typing"><i></i><i></i><i></i></span>
           </div>
         </div>
-        <div class="mock-note">
-          <h3>Support That Actually Answers</h3>
-          <p>Website tickets flow straight into Telegram — customers get fast, human replies.</p>
-          <ul>
-            <li>Website ticket → Telegram → reply in chat</li>
-            <li>One-tap payment Approve / Reject</li>
-            <li>Key recovery by payment mobile number</li>
-          </ul>
-        </div>
+        <div class="mock-foot"><h3>Customer Support</h3><span class="cat">Telegram · Web</span></div>
       </div>
-    </div>
 
-    <div class="panel" id="p-deploy">
-      <div class="mock-grid">
-        <div class="window">
-          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span class="title">deploy — production</span></div>
-          <div class="term">$ npm run build
-<span class="dim">✓ tests passed · dist ready</span>
-$ zip -r store-package.zip dist
-<span class="dim">✓ Chrome Web Store package</span>
-$ sign firefox.xpi --amo
-<span class="dim">✓ Mozilla signed · v2.2.3</span>
-$ deploy autofiller.swaptechbd.com
-<span class="dim">✓ live · auto-update active</span>
-<span style="color:#fbbf24">🚀 Shipped to production</span></div>
+      <div class="mock-card">
+        <div class="mock-body gh-mock">
+          <div class="winbar"><span class="dot r"></span><span class="dot y"></span><span class="dot g"></span><span style="margin-left:8px">github.com/codewithriyad</span></div>
+          <div class="gh-body">
+            <div class="gh-repo"><b>st-teletalk-job-auto-filler</b><span class="gh-pill">Public</span></div>
+            <div class="gh-file"><span>📄 README.md</span><span>product info</span></div>
+            <div class="gh-file"><span>📦 Releases</span><span>v2.2.3 · Latest</span></div>
+            <div class="gh-file"><span>🧩 st-teletalk-job-auto-filler-2.2.3.xpi</span><span>signed</span></div>
+            <div class="gh-rel"><span>🚀 Release published</span><b>v2.2.3</b></div>
+          </div>
         </div>
-        <div class="mock-note">
-          <h3>Ship It. Support It.</h3>
-          <p>From first commit to store release and live updates — the full cycle, handled end to end.</p>
-          <ul>
-            <li>Chrome Web Store &amp; Mozilla AMO releases</li>
-            <li>Signed builds with auto-update</li>
-            <li>Linux server deployment &amp; monitoring</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section id="about" class="reveal">
-    <div class="sec-head"><span class="no">02</span><h2>About Me</h2></div>
-    <p class="sub">A product-focused developer who ships complete, working solutions.</p>
-    <div class="about">
-      <p>I'm the developer behind <b>Swap Tech</b>, where I build software products used by real customers. My flagship product is <b>ST TeleTalk Job Auto-Filler</b> — a Chrome &amp; Firefox extension that helps job applicants fill Teletalk job application forms quickly and accurately, complete with license activation, a credit system, online payments and customer support.</p>
-      <p>I work across the full product cycle: planning, development, deployment on Linux servers, payment integration, browser-store releases and ongoing support. I care about tools that are fast, reliable and genuinely useful.</p>
-    </div>
-  </section>
-
-  <section class="reveal">
-    <div class="spotlight">
-      <div>
-        <span class="tag">Flagship Product</span>
-        <h3>ST TeleTalk Job Auto-Filler</h3>
-        <p>A complete software product — not just an extension. It fills Teletalk job application forms in seconds, with a full business system behind it.</p>
-        <ul>
-          <li>One-click accurate form filling for job applicants</li>
-          <li>License activation with device-bound keys</li>
-          <li>Credit system with free trial for new users</li>
-          <li>bKash payments with automatic key delivery</li>
-          <li>Telegram-powered customer support</li>
-        </ul>
-        <div class="btns" style="margin-top:20px">
-          <a class="btn primary" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">Visit Product →</a>
-          <a class="btn" href="https://github.com/codewithriyad/st-teletalk-job-auto-filler/releases/latest" target="_blank" rel="noopener">GitHub Release</a>
-        </div>
-      </div>
-      <div class="panelbox">
-        <div><span>Platforms</span><b>Chrome · Firefox</b></div>
-        <div><span>Activation</span><b>License Key</b></div>
-        <div><span>Payments</span><b>bKash · Nagad · Rocket</b></div>
-        <div><span>Support</span><b>Telegram</b></div>
-        <div><span>Updates</span><b>Auto-update</b></div>
+        <div class="mock-foot"><h3>Open Releases</h3><span class="cat">GitHub · Stores</span></div>
       </div>
     </div>
   </section>
 
   <section id="projects" class="reveal">
-    <div class="sec-head"><span class="no">03</span><h2>Featured Projects</h2></div>
+    <h2>Projects</h2><div class="h2bar"></div>
     <p class="sub">Products and tools I've built, shipped and maintain.</p>
-    <div class="grid">
-      <div class="card tilt">
-        <span class="tag">Flagship Product</span>
-        <h3>ST TeleTalk Job Auto-Filler</h3>
-        <p>Chrome &amp; Firefox extension for fast, accurate Teletalk job application form filling — with license-based activation, credit system, bKash payments and Telegram-powered support.</p>
-        <div class="tech"><span>JavaScript</span><span>Chrome</span><span>Firefox</span><span>Payments</span></div>
-        <a class="more" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">Visit Product →</a> &nbsp;·&nbsp; <a class="more" href="https://github.com/codewithriyad/st-teletalk-job-auto-filler/releases/latest" target="_blank" rel="noopener">GitHub Release →</a>
+    <div class="proj-grid">
+      <div class="proj">
+        <div class="thumb t1"><span class="badge">Flagship Product</span><span class="big">Auto-Filler</span></div>
+        <div class="proj-body">
+          <h3>ST TeleTalk Job Auto-Filler</h3>
+          <p class="meta">Swap Tech · Chrome &amp; Firefox · v2.2.3</p>
+          <p>Fill Teletalk job application forms in seconds — license activation, credit system, bKash payments and Telegram support.</p>
+          <a class="plink" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">Visit product ↗</a> &nbsp;·&nbsp; <a class="plink" href="https://github.com/codewithriyad/st-teletalk-job-auto-filler/releases/latest" target="_blank" rel="noopener">GitHub release ↗</a>
+        </div>
       </div>
-      <div class="card tilt">
-        <span class="tag">Android · Windows</span>
-        <h3>Syndic</h3>
-        <p>Your Android phone and your PC, working as one — notifications, messages, calls, clipboard, files, photos, screen mirroring and phone apps in windows. Free, open source, local-first and end-to-end encrypted, with no account and no cloud.</p>
-        <div class="tech"><span>Rust</span><span>Android</span><span>Windows</span><span>E2E Encrypted</span></div>
-        <a class="more" href="https://github.com/codewithriyad/syndic" target="_blank" rel="noopener">View on GitHub →</a>
+      <div class="proj">
+        <div class="thumb t2"><span class="badge">Android · Windows</span><span class="big">Syndic</span></div>
+        <div class="proj-body">
+          <h3>Syndic</h3>
+          <p class="meta">Rust · Android · Windows · E2E Encrypted</p>
+          <p>Your Android phone and PC working as one — notifications, messages, calls, clipboard, files and screen mirroring, local-first with no cloud.</p>
+          <a class="plink" href="https://github.com/codewithriyad/syndic" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
       </div>
-      <div class="card tilt">
-        <span class="tag">Private Project</span>
-        <h3>AuraNet Hotspot OS</h3>
-        <p>OpenWrt-based hotspot &amp; WISP management system featuring cloud mesh, anti-brick SafeMode, dynamic billing and Telegram bot integration.</p>
-        <div class="tech"><span>OpenWrt</span><span>WISP</span><span>Telegram Bot</span></div>
+      <div class="proj">
+        <div class="thumb t3"><span class="badge">Private Project</span><span class="big">AuraNet</span></div>
+        <div class="proj-body">
+          <h3>AuraNet Hotspot OS</h3>
+          <p class="meta">OpenWrt · WISP · Telegram Bot</p>
+          <p>Hotspot &amp; WISP management system with cloud mesh, anti-brick SafeMode, dynamic billing and Telegram bot integration.</p>
+        </div>
       </div>
-      <div class="card tilt">
-        <span class="tag fork">Fork · Customized</span>
-        <h3>ST Download Manager</h3>
-        <p>Open-source Windows download manager with browser video integration, customized under the ST brand.</p>
-        <div class="tech"><span>JavaScript</span><span>Windows</span></div>
-        <a class="more" href="https://github.com/codewithriyad/ST-Download-Manager" target="_blank" rel="noopener">View on GitHub →</a>
+      <div class="proj">
+        <div class="thumb t4"><span class="badge">Fork · Customized</span><span class="big">TeleDrive</span></div>
+        <div class="proj-body">
+          <h3>TeleDrive</h3>
+          <p class="meta">Kotlin · TypeScript · Telegram</p>
+          <p>Turn a private Telegram channel into a personal cloud drive — Android, Windows, Linux and macOS with auto backup.</p>
+          <a class="plink" href="https://github.com/codewithriyad/TeleDrive" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
       </div>
-      <div class="card tilt">
-        <span class="tag fork">Fork · Customized</span>
-        <h3>TeleDrive</h3>
-        <p>Turn a private Telegram channel into a personal cloud drive — Android, Windows, Linux and macOS, with auto backup and optional end-to-end encryption.</p>
-        <div class="tech"><span>Kotlin</span><span>TypeScript</span><span>Telegram</span></div>
-        <a class="more" href="https://github.com/codewithriyad/TeleDrive" target="_blank" rel="noopener">View on GitHub →</a>
+      <div class="proj">
+        <div class="thumb t5"><span class="badge">Fork · Customized</span><span class="big">ST Downloads</span></div>
+        <div class="proj-body">
+          <h3>ST Download Manager</h3>
+          <p class="meta">JavaScript · Windows · Electron</p>
+          <p>Open-source Windows download manager with browser video integration, customized under the ST brand.</p>
+          <a class="plink" href="https://github.com/codewithriyad/ST-Download-Manager" target="_blank" rel="noopener">View on GitHub ↗</a>
+        </div>
       </div>
+      <div class="proj">
+        <div class="thumb t1"><span class="badge">Portfolio</span><span class="big">codewithriyad</span></div>
+        <div class="proj-body">
+          <h3>This Portfolio</h3>
+          <p class="meta">HTML · CSS · JavaScript · GitHub Pages</p>
+          <p>A workstation-style personal portfolio with interactive product mocks, live GitHub activity and a full product showcase.</p>
+          <a class="plink" href="https://github.com/codewithriyad/codewithriyad.github.io" target="_blank" rel="noopener">View source repo ↗</a>
+        </div>
+      </div>
+    </div>
+    <a class="seeall" href="https://github.com/codewithriyad?tab=repositories" target="_blank" rel="noopener">See all repositories ↗</a>
+  </section>
+
+  <section id="journey" class="reveal">
+    <h2>Journey</h2><div class="h2bar"></div>
+    <p class="sub">From first repositories to shipped products with real customers.</p>
+    <div class="journey">
+      <div class="jitem"><span class="yr">2026</span><span class="pill">Flagship</span><h3>ST TeleTalk Job Auto-Filler</h3><p class="org">Swap Tech · Chrome &amp; Firefox</p><p>Launched a complete product: extension, license &amp; credit system, bKash payments, store releases and Telegram support.</p></div>
+      <div class="jitem"><span class="yr">2026</span><span class="pill">Ecosystem</span><h3>Product Ecosystem</h3><p class="org">Syndic · AuraNet · ST Tools</p><p>Expanded into phone-PC sync, hotspot systems and desktop utilities — each shipped with releases and support.</p></div>
+      <div class="jitem"><span class="yr">2025</span><span class="pill">Start</span><h3>Building in Public</h3><p class="org">GitHub · codewithriyad</p><p>Started publishing tools and experiments on GitHub, growing into full product development at Swap Tech.</p></div>
     </div>
   </section>
 
   <section id="services" class="reveal">
-    <div class="sec-head"><span class="no">04</span><h2>What I Do</h2></div>
+    <h2>What I Build</h2><div class="h2bar"></div>
     <p class="sub">From a rough idea to a shipped, supported product.</p>
-    <div class="svc">
-      <div class="card"><div class="icon">🧩</div><h3>Browser Extensions</h3><p>Chrome &amp; Firefox extensions with store-ready builds, auto-updates and licensing.</p></div>
-      <div class="card"><div class="icon">⚙️</div><h3>Web Automation</h3><p>Form-filling, data extraction and workflow automation that saves hours of manual work.</p></div>
-      <div class="card"><div class="icon">💳</div><h3>Licensing &amp; Payments</h3><p>License keys, credit systems and payment integration for selling software products.</p></div>
-      <div class="card"><div class="icon">🖥️</div><h3>Desktop &amp; Server Tools</h3><p>Practical utilities and Linux server systems for shops and small businesses.</p></div>
-    </div>
-  </section>
-
-  <section id="skills" class="reveal">
-    <div class="sec-head"><span class="no">05</span><h2>Skills Stack</h2></div>
-    <p class="sub">Layer by layer — the stack behind every product I ship.</p>
-    <div class="layers">
-      <div class="layer"><span class="lid">L5</span><div><b>Product Systems</b><br><span>Licensing · Credits · Payments · Support</span></div><span>💳</span></div>
-      <div class="layer"><span class="lid">L4</span><div><b>Browser Extensions</b><br><span>Chrome · Firefox · Store releases · Auto-update</span></div><span>🧩</span></div>
-      <div class="layer"><span class="lid">L3</span><div><b>Web &amp; Automation</b><br><span>JavaScript · TypeScript · PHP · Form automation</span></div><span>⚙️</span></div>
-      <div class="layer"><span class="lid">L2</span><div><b>Apps &amp; Tools</b><br><span>Python · Kotlin · Rust · Desktop utilities</span></div><span>🖥️</span></div>
-      <div class="layer"><span class="lid">L1</span><div><b>Infrastructure</b><br><span>Linux servers · Git &amp; GitHub · Telegram Bot API</span></div><span>🚀</span></div>
+    <div class="goals">
+      <div class="goal"><div class="tile">🧩</div><h3>Browser Extensions</h3><p>Chrome &amp; Firefox extensions with store-ready builds, auto-updates and licensing.</p></div>
+      <div class="goal"><div class="tile">⚙️</div><h3>Web Automation</h3><p>Form-filling, data extraction and workflow automation that saves hours of manual work.</p></div>
+      <div class="goal"><div class="tile">💳</div><h3>Licensing &amp; Payments</h3><p>License keys, credit systems and payment integration for selling software products.</p></div>
+      <div class="goal"><div class="tile">🖥️</div><h3>Desktop &amp; Server Tools</h3><p>Practical utilities and Linux server systems for shops and small businesses.</p></div>
     </div>
   </section>
 
   <section class="reveal">
-    <div class="sec-head"><span class="no">06</span><h2>How I Work</h2></div>
-    <p class="sub">Every product goes through the same disciplined cycle.</p>
-    <div class="process">
-      <div class="step"><div class="n">01</div><h3>Idea</h3><p>Start from a real problem people actually face every day.</p></div>
-      <div class="step"><div class="n">02</div><h3>Build</h3><p>Develop fast, test on real data, and polish until it feels effortless.</p></div>
-      <div class="step"><div class="n">03</div><h3>Launch</h3><p>Deploy with licensing, payments and store releases handled end to end.</p></div>
-      <div class="step"><div class="n">04</div><h3>Support</h3><p>Listen to users, fix fast, and keep improving after launch.</p></div>
+    <h2>Find Me Online</h2><div class="h2bar"></div>
+    <div class="socials">
+      <a class="social" href="https://github.com/codewithriyad" target="_blank" rel="noopener"><span class="sicon" style="background:#24292f">GH</span><span><b>GitHub</b><span>codewithriyad</span></span></a>
+      <a class="social" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener"><span class="sicon" style="background:#0f6f5c">ST</span><span><b>ST TeleTalk Job Auto-Filler</b><span>autofiller.swaptechbd.com</span></span></a>
+      <a class="social" href="https://github.com/codewithriyad/st-teletalk-job-auto-filler/releases/latest" target="_blank" rel="noopener"><span class="sicon" style="background:#c99700">v2</span><span><b>Latest Release</b><span>v2.2.3 · signed build</span></span></a>
+      <a class="social" href="https://github.com/codewithriyad/syndic" target="_blank" rel="noopener"><span class="sicon" style="background:#2563eb">SY</span><span><b>Syndic</b><span>Android · Windows</span></span></a>
+      <a class="social" href="https://github.com/codewithriyad/TeleDrive" target="_blank" rel="noopener"><span class="sicon" style="background:#229ed9">TD</span><span><b>TeleDrive</b><span>Telegram cloud drive</span></span></a>
+      <a class="social" href="https://codewithriyad.github.io/" target="_blank" rel="noopener"><span class="sicon" style="background:#7c3aed">MR</span><span><b>Portfolio</b><span>codewithriyad.github.io</span></span></a>
     </div>
   </section>
 
-  <section class="reveal">
-    <div class="sec-head"><span class="no">07</span><h2>GitHub Activity</h2></div>
-    <p class="sub">Live from my GitHub profile.</p>
-    <div class="ghstats">
-      <div class="step" style="min-width:210px;text-align:center"><div class="n">GitHub</div><h3>codewithriyad</h3><p>Products, releases &amp; open-source work</p></div>
-      <div class="step" style="min-width:210px;text-align:center"><div class="n">v2.2.3</div><h3>Latest Release</h3><p>ST TeleTalk Job Auto-Filler</p></div>
-      <div class="step" style="min-width:210px;text-align:center"><div class="n">5+</div><h3>Featured Projects</h3><p>Extensions · Apps · Tools</p></div>
+  <section id="about" class="reveal">
+    <h2>About Me</h2><div class="h2bar"></div>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm <b>MD RIYAD PARVEZ</b>, the developer behind <b>Swap Tech</b> in Santhia Bazar, Pabna. I build software products used by real customers — starting with <b>ST TeleTalk Job Auto-Filler</b>, a Chrome &amp; Firefox extension that fills Teletalk job application forms in seconds.</p>
+        <p>I work across the full product cycle: planning, development, Linux server deployment, payment integration, browser-store releases and ongoing support. Every product ships with the system to sell it — <b>licensing, credits, payments and Telegram support</b>.</p>
+        <p>What I offer is complete ownership: one developer taking a product from idea to a supported, revenue-ready release.</p>
+      </div>
+      <div class="glance">
+        <div class="eyebrow">At a Glance</div>
+        <div class="gblock"><h3>🧩 Product Builder</h3><p>Extensions, automation and utilities — designed, shipped and supported end to end.</p></div>
+        <div class="gblock"><h3>💳 Business Systems</h3><p>Licensing, credit systems, bKash payments and admin panels behind every product.</p></div>
+        <div class="gblock"><h3>📍 Based in Pabna</h3><p>Swap Tech · Santhia Bazar, Pabna, Bangladesh — building for users everywhere.</p></div>
+      </div>
     </div>
-    <div class="btns" style="justify-content:center;margin-top:22px"><a class="btn primary" href="https://github.com/codewithriyad" target="_blank" rel="noopener">Visit GitHub Profile →</a></div>
   </section>
 
   <section id="contact" class="reveal">
     <div class="contact">
-      <h2>Let's Connect</h2>
-      <p class="sub" style="margin:10px auto 24px">Interested in my products or want to work together? Find me on GitHub or visit my product website.</p>
+      <h2>Let's Connect</h2><div class="h2bar" style="margin:12px auto 14px"></div>
+      <p class="sub" style="margin:0 auto 24px">Interested in my products or want to work together? Find me on GitHub or visit my product website.</p>
       <div class="btns" style="justify-content:center">
         <a class="btn primary" href="https://github.com/codewithriyad" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">ST TeleTalk Job Auto-Filler</a>
+        <a class="btn" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">ST TeleTalk Job Auto-Filler ↗</a>
       </div>
     </div>
   </section>
 </main>
 
 <footer>
-  <div class="wrap">© <span id="year"></span> MD RIYAD PARVEZ · Swap Tech · Santhia Bazar, Pabna, Bangladesh</div>
+  <div class="wrap">© <span id="year"></span> MD RIYAD PARVEZ · Swap Tech · Santhia Bazar, Pabna, Bangladesh · <a href="#top" style="color:var(--primary);font-weight:700">Back to top ↑</a></div>
 </footer>
+<button id="topbtn" title="Back to top">↑</button>
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-const words=['browser extensions','web automation tools','practical software products','tools people actually use'];
-const el=document.getElementById('typed');let w=0,c=0,del=false;
-function tick(){const word=words[w];el.textContent=word.slice(0,c);
-  if(!del){c++;if(c>word.length){del=true;setTimeout(tick,1600);return}}
-  else{c--;if(c===0){del=false;w=(w+1)%words.length}}
-  setTimeout(tick,del?38:72)}
-tick();
-const codeLines=[
-'<span class="cm">// Swap Tech — product builder</span>',
-'<span class="kw">const</span> developer = {',
-'  name: <span class="str">"MD RIYAD PARVEZ"</span>,',
-'  stack: [<span class="str">"Python"</span>, <span class="str">"JavaScript"</span>, <span class="str">"PHP"</span>],',
-'  flagship: <span class="str">"ST TeleTalk Job Auto-Filler"</span>,',
-'  ships: <span class="kw">true</span>',
-'};',
-'',
-'<span class="kw">function</span> <span class="fn">buildProduct</span>(idea) {',
-'  <span class="kw">return</span> design(idea)',
-'    .<span class="fn">develop</span>()',
-'    .<span class="fn">addLicensing</span>()',
-'    .<span class="fn">addPayments</span>(<span class="str">"bKash"</span>)',
-'    .<span class="fn">launch</span>(); <span class="cm">// 🚀</span>',
-'}'
-];
-const codebox=document.getElementById('codebox');let li=0;
-function typeCode(){if(li<codeLines.length){codebox.innerHTML+=codeLines[li]+'\n';li++;setTimeout(typeCode,260)}}
-typeCode();
-document.querySelectorAll('.tab').forEach(t=>t.addEventListener('click',()=>{
-  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('active'));
-  document.querySelectorAll('.panel').forEach(x=>x.classList.remove('active'));
-  t.classList.add('active');document.getElementById(t.dataset.panel).classList.add('active');
-}));
+const tc=document.getElementById('tc');let f=0;
+setInterval(()=>{f=(f+1)%(60*8);const s=Math.floor(f/60),fr=f%60;tc.textContent='00:00:'+String(s).padStart(2,'0')+':'+String(fr).padStart(2,'0')},1000/30);
 const fb=document.getElementById('fillbtn'),fm=document.getElementById('fillmsg');
 if(fb){fb.addEventListener('click',()=>{fb.textContent='Filling…';fm.textContent='';setTimeout(()=>{fb.textContent='Fill Application Form';fm.textContent='✓ Form filled — 1 credit used · Undo available'},900)})}
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
 document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
-document.querySelectorAll('.tilt').forEach(card=>{
-  card.addEventListener('mousemove',e=>{
-    const r=card.getBoundingClientRect();
-    const x=e.clientX-r.left,y=e.clientY-r.top;
-    card.style.setProperty('--mx',x+'px');card.style.setProperty('--my',y+'px');
-    const rx=((y/r.height)-.5)*-7,ry=((x/r.width)-.5)*7;
-    card.style.transform=`perspective(800px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px)`;
-  });
-  card.addEventListener('mouseleave',()=>{card.style.transform=''});
-});
+const prog=document.getElementById('progress'),topbtn=document.getElementById('topbtn');
+addEventListener('scroll',()=>{const h=document.documentElement;const p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;prog.style.width=p+'%';topbtn.classList.toggle('show',h.scrollTop>600)},{passive:true});
+topbtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
 </script>
 </body>
 </html>
