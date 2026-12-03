@@ -5,56 +5,62 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>MD RIYAD PARVEZ — Software Developer & Product Builder</title>
 <meta name="description" content="MD RIYAD PARVEZ is a software developer and product builder at Swap Tech, building browser extensions, web automation tools and practical software products.">
+<meta property="og:title" content="MD RIYAD PARVEZ — Software Developer & Product Builder">
+<meta property="og:description" content="Building browser extensions, web automation and practical software products at Swap Tech.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://codewithriyad.github.io/">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>">
 <style>
   :root{
-    --bg:#070b18; --bg2:#0c1226; --card:rgba(255,255,255,.045); --card-solid:#121a33;
-    --text:#f2f5ff; --muted:#a9b4d8; --accent:#7c9bff; --accent2:#3ee6c4; --accent3:#c084fc;
-    --border:rgba(255,255,255,.09); --radius:20px;
+    --bg:#060a17; --bg2:#0b1124; --card:rgba(255,255,255,.04);
+    --text:#f3f6ff; --muted:#aab6da; --accent:#7c9bff; --accent2:#3ee6c4; --accent3:#c084fc;
+    --border:rgba(255,255,255,.09); --radius:22px;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{font-family:'Segoe UI',system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-  .bgfx{position:fixed;inset:0;z-index:-1;background:
-    radial-gradient(900px 520px at 88% -8%,rgba(124,155,255,.28),transparent 55%),
-    radial-gradient(760px 460px at -8% 18%,rgba(62,230,196,.16),transparent 52%),
-    radial-gradient(700px 500px at 55% 105%,rgba(192,132,252,.14),transparent 55%),
+  .bgfx{position:fixed;inset:0;z-index:-2;background:
+    radial-gradient(950px 540px at 88% -8%,rgba(124,155,255,.3),transparent 55%),
+    radial-gradient(780px 470px at -8% 18%,rgba(62,230,196,.17),transparent 52%),
+    radial-gradient(720px 520px at 55% 108%,rgba(192,132,252,.15),transparent 55%),
     linear-gradient(180deg,var(--bg),var(--bg2))}
-  .orb{position:absolute;border-radius:50%;filter:blur(70px);opacity:.5;animation:float 14s ease-in-out infinite}
-  .orb.a{width:340px;height:340px;background:#3550c8;top:-90px;right:6%}
-  .orb.b{width:260px;height:260px;background:#0f766e;top:38%;left:-80px;animation-delay:-5s}
-  .orb.c{width:300px;height:300px;background:#6d28d9;bottom:-110px;right:22%;animation-delay:-9s}
-  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-26px)}}
+  .gridfx{position:fixed;inset:0;z-index:-1;opacity:.35;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+  .orb{position:absolute;border-radius:50%;filter:blur(72px);opacity:.5;animation:float 15s ease-in-out infinite}
+  .orb.a{width:350px;height:350px;background:#3550c8;top:-95px;right:6%}
+  .orb.b{width:270px;height:270px;background:#0f766e;top:40%;left:-85px;animation-delay:-5s}
+  .orb.c{width:310px;height:310px;background:#6d28d9;bottom:-115px;right:20%;animation-delay:-9s}
+  @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-28px)}}
   a{color:inherit;text-decoration:none}
-  .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
-  header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(7,11,24,.72);border-bottom:1px solid var(--border)}
+  .wrap{max-width:1140px;margin:0 auto;padding:0 22px}
+  header{position:sticky;top:0;z-index:20;backdrop-filter:blur(14px);background:rgba(6,10,23,.72);border-bottom:1px solid var(--border)}
   nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
-  .brand{font-weight:800;letter-spacing:.5px;font-size:1.05rem}
+  .brand{font-weight:850;letter-spacing:.6px;font-size:1.05rem}
   .brand span{color:var(--accent2)}
   .navlinks{display:flex;gap:24px;font-size:.95rem;color:var(--muted)}
   .navlinks a{position:relative}
   .navlinks a:hover{color:var(--text)}
   .navlinks a::after{content:"";position:absolute;left:0;bottom:-4px;height:2px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:.25s}
   .navlinks a:hover::after{width:100%}
-  .hero{padding:92px 0 64px;display:grid;grid-template-columns:1.55fr .85fr;gap:40px;align-items:center}
-  .kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid var(--border);border-radius:999px;color:var(--accent2);font-size:.8rem;letter-spacing:1.8px;text-transform:uppercase;background:rgba(62,230,196,.06)}
+  .hero{padding:96px 0 60px;display:grid;grid-template-columns:1.55fr .85fr;gap:42px;align-items:center}
+  .kicker{display:inline-flex;align-items:center;gap:8px;padding:7px 15px;border:1px solid var(--border);border-radius:999px;color:var(--accent2);font-size:.79rem;letter-spacing:1.8px;text-transform:uppercase;background:rgba(62,230,196,.06)}
   .kicker i{width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 12px var(--accent2);animation:pulse 2s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-  h1{font-size:clamp(2.4rem,5.6vw,4rem);line-height:1.1;margin:20px 0 8px;font-weight:850}
+  h1{font-size:clamp(2.5rem,5.8vw,4.2rem);line-height:1.08;margin:20px 0 8px;font-weight:880;letter-spacing:-.5px}
   h1 .grad{background:linear-gradient(92deg,var(--accent),var(--accent2) 55%,var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .role{font-size:clamp(1.05rem,2.4vw,1.4rem);font-weight:650;color:var(--text)}
+  .role{font-size:clamp(1.05rem,2.4vw,1.42rem);font-weight:650}
   .role .typed{color:var(--accent2)}
   .caret{display:inline-block;width:2px;height:1.05em;background:var(--accent2);vertical-align:-.15em;margin-left:2px;animation:blink 1s steps(1) infinite}
   @keyframes blink{50%{opacity:0}}
-  .lead{color:var(--muted);margin:16px 0 28px;max-width:580px;font-size:1.02rem}
+  .lead{color:var(--muted);margin:16px 0 28px;max-width:590px;font-size:1.03rem}
   .btns{display:flex;gap:14px;flex-wrap:wrap}
-  .btn{padding:13px 24px;border-radius:13px;font-weight:700;font-size:.95rem;border:1px solid var(--border);transition:.22s;background:rgba(255,255,255,.03)}
-  .btn.primary{background:linear-gradient(92deg,var(--accent),#4f6fe8);border:none;color:#fff;box-shadow:0 12px 32px rgba(79,111,232,.35)}
+  .btn{padding:13px 25px;border-radius:13px;font-weight:700;font-size:.95rem;border:1px solid var(--border);transition:.22s;background:rgba(255,255,255,.03)}
+  .btn.primary{background:linear-gradient(92deg,var(--accent),#4f6fe8);border:none;color:#fff;box-shadow:0 14px 34px rgba(79,111,232,.38)}
   .btn:hover{transform:translateY(-3px);border-color:rgba(124,155,255,.55)}
-  .stats{display:flex;gap:34px;margin-top:36px;flex-wrap:wrap}
-  .stat b{display:block;font-size:1.5rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stats{display:flex;gap:36px;margin-top:38px;flex-wrap:wrap}
+  .stat b{display:block;font-size:1.45rem;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
   .stat span{color:var(--muted);font-size:.85rem}
-  .avatar-wrap{position:relative;text-align:center}
-  .avatar-ring{width:230px;height:230px;margin:0 auto;border-radius:50%;padding:5px;background:conic-gradient(from 120deg,var(--accent),var(--accent2),var(--accent3),var(--accent));animation:spin 9s linear infinite}
+  .avatar-wrap{text-align:center}
+  .avatar-ring{width:236px;height:236px;margin:0 auto;border-radius:50%;padding:5px;background:conic-gradient(from 120deg,var(--accent),var(--accent2),var(--accent3),var(--accent));animation:spin 9s linear infinite;box-shadow:0 24px 60px rgba(0,0,0,.45)}
   @keyframes spin{to{transform:rotate(360deg)}}
   .avatar-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid var(--bg);animation:spinrev 9s linear infinite}
   @keyframes spinrev{to{transform:rotate(-360deg)}}
@@ -62,16 +68,31 @@
   .avatar-card h3{font-size:1.1rem}
   .avatar-card p{color:var(--muted);font-size:.92rem}
   .loc{margin-top:8px;font-size:.88rem;color:var(--accent2)}
-  section{padding:58px 0}
+  .marquee{overflow:hidden;border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:14px 0;background:rgba(255,255,255,.02)}
+  .marquee-track{display:flex;gap:44px;width:max-content;animation:scroll 26s linear infinite;color:var(--muted);font-weight:650;letter-spacing:1.2px;text-transform:uppercase;font-size:.82rem;white-space:nowrap}
+  .marquee-track b{color:var(--accent2)}
+  @keyframes scroll{to{transform:translateX(-50%)}}
+  section{padding:60px 0}
   .sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:8px}
   .sec-head .no{color:var(--accent2);font-weight:800;font-size:.95rem}
-  h2{font-size:1.85rem;font-weight:800}
-  .sub{color:var(--muted);margin-bottom:28px;max-width:660px}
+  h2{font-size:1.9rem;font-weight:830}
+  .sub{color:var(--muted);margin-bottom:28px;max-width:670px}
+  .spotlight{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;background:linear-gradient(150deg,rgba(124,155,255,.14),rgba(62,230,196,.06));border:1px solid rgba(124,155,255,.3);border-radius:26px;padding:32px;backdrop-filter:blur(8px)}
+  .spotlight h3{font-size:1.5rem;margin:10px 0}
+  .spotlight p{color:var(--muted)}
+  .spotlight ul{list-style:none;margin-top:14px;color:var(--muted)}
+  .spotlight li{padding:5px 0 5px 26px;position:relative}
+  .spotlight li::before{content:"✓";position:absolute;left:0;color:var(--accent2);font-weight:800}
+  .spotlight .panel{background:rgba(6,10,23,.55);border:1px solid var(--border);border-radius:18px;padding:22px;align-self:center}
+  .spotlight .panel div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:.93rem}
+  .spotlight .panel div:last-child{border-bottom:none}
+  .spotlight .panel span{color:var(--muted)}
   .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-  .card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;backdrop-filter:blur(8px);transition:.25s;overflow:hidden}
+  .card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:26px;backdrop-filter:blur(8px);transition:transform .25s,border-color .25s,box-shadow .25s;overflow:hidden;transform-style:preserve-3d;will-change:transform}
   .card::before{content:"";position:absolute;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));opacity:0;transition:.25s}
-  .card:hover{transform:translateY(-6px);border-color:rgba(124,155,255,.5);box-shadow:0 22px 48px rgba(0,0,0,.38)}
-  .card:hover::before{opacity:1}
+  .card::after{content:"";position:absolute;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(124,155,255,.22),transparent 65%);top:var(--my,-80px);left:var(--mx,-80px);transform:translate(-50%,-50%);pointer-events:none;opacity:0;transition:opacity .25s}
+  .card:hover{border-color:rgba(124,155,255,.5);box-shadow:0 24px 50px rgba(0,0,0,.4)}
+  .card:hover::before,.card:hover::after{opacity:1}
   .tag{display:inline-block;font-size:.7rem;letter-spacing:1.3px;text-transform:uppercase;color:var(--accent2);border:1px solid rgba(62,230,196,.35);padding:3px 10px;border-radius:999px;margin-bottom:13px;background:rgba(62,230,196,.05)}
   .tag.fork{color:var(--muted);border-color:var(--border);background:transparent}
   .card h3{font-size:1.18rem;margin-bottom:8px}
@@ -85,21 +106,26 @@
   .about p+p{margin-top:13px}
   .about b{color:var(--text)}
   .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-  .svc .card{padding:24px}
   .svc .icon{font-size:1.7rem;margin-bottom:12px}
+  .process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+  .step{background:var(--card);border:1px solid var(--border);border-radius:var(--radius);padding:24px;backdrop-filter:blur(8px)}
+  .step .n{font-size:2rem;font-weight:880;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .step h3{margin:8px 0 6px;font-size:1.05rem}
+  .step p{color:var(--muted);font-size:.92rem}
   .skills{display:flex;flex-wrap:wrap;gap:10px}
   .chip{padding:9px 17px;border-radius:999px;background:var(--card);border:1px solid var(--border);font-size:.9rem;color:var(--muted);transition:.2s}
   .chip:hover{border-color:rgba(62,230,196,.5);color:var(--text);transform:translateY(-2px)}
   .chip b{color:var(--text)}
-  .contact{text-align:center;background:linear-gradient(160deg,rgba(124,155,255,.12),rgba(62,230,196,.07));border:1px solid var(--border);border-radius:24px;padding:46px 24px;backdrop-filter:blur(8px)}
+  .contact{text-align:center;background:linear-gradient(160deg,rgba(124,155,255,.13),rgba(62,230,196,.07));border:1px solid var(--border);border-radius:26px;padding:48px 24px;backdrop-filter:blur(8px)}
   footer{border-top:1px solid var(--border);padding:28px 0;color:var(--muted);font-size:.9rem;text-align:center}
   .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
   .reveal.in{opacity:1;transform:none}
-  @media(max-width:840px){.hero{grid-template-columns:1fr;padding-top:58px}.navlinks{display:none}.avatar-ring{width:190px;height:190px}}
+  @media(max-width:840px){.hero{grid-template-columns:1fr;padding-top:58px}.navlinks{display:none}.avatar-ring{width:192px;height:192px}.spotlight{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <div class="bgfx"><div class="orb a"></div><div class="orb b"></div><div class="orb c"></div></div>
+<div class="gridfx"></div>
 <header>
   <div class="wrap">
     <nav>
@@ -141,7 +167,14 @@
       </div>
     </div>
   </div>
+</main>
 
+<div class="marquee"><div class="marquee-track">
+  <span>Browser Extensions</span><b>✦</b><span>Web Automation</span><b>✦</b><span>Python</span><b>✦</b><span>JavaScript</span><b>✦</b><span>PHP</span><b>✦</b><span>Payment Systems</span><b>✦</b><span>Telegram Bots</span><b>✦</b><span>Linux Servers</span><b>✦</b>
+  <span>Browser Extensions</span><b>✦</b><span>Web Automation</span><b>✦</b><span>Python</span><b>✦</b><span>JavaScript</span><b>✦</b><span>PHP</span><b>✦</b><span>Payment Systems</span><b>✦</b><span>Telegram Bots</span><b>✦</b><span>Linux Servers</span><b>✦</b>
+</div></div>
+
+<main class="wrap">
   <section id="about" class="reveal">
     <div class="sec-head"><span class="no">01</span><h2>About Me</h2></div>
     <p class="sub">A product-focused developer who ships complete, working solutions.</p>
@@ -151,45 +184,70 @@
     </div>
   </section>
 
+  <section class="reveal">
+    <div class="spotlight">
+      <div>
+        <span class="tag">Flagship Product</span>
+        <h3>ST TeleTalk Job Auto-Filler</h3>
+        <p>A complete software product — not just an extension. It fills Teletalk job application forms in seconds, with a full business system behind it.</p>
+        <ul>
+          <li>One-click accurate form filling for job applicants</li>
+          <li>License activation with device-bound keys</li>
+          <li>Credit system with free trial for new users</li>
+          <li>bKash payments with automatic key delivery</li>
+          <li>Telegram-powered customer support</li>
+        </ul>
+        <div class="btns" style="margin-top:20px"><a class="btn primary" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">Visit Product →</a></div>
+      </div>
+      <div class="panel">
+        <div><span>Platforms</span><b>Chrome · Firefox</b></div>
+        <div><span>Activation</span><b>License Key</b></div>
+        <div><span>Payments</span><b>bKash · Nagad · Rocket</b></div>
+        <div><span>Support</span><b>Telegram</b></div>
+        <div><span>Updates</span><b>Auto-update</b></div>
+      </div>
+    </div>
+  </section>
+
   <section id="projects" class="reveal">
     <div class="sec-head"><span class="no">02</span><h2>Featured Projects</h2></div>
     <p class="sub">Products and tools I've built, shipped and maintain.</p>
     <div class="grid">
-      <div class="card">
+      <div class="card tilt">
         <span class="tag">Flagship Product</span>
         <h3>ST TeleTalk Job Auto-Filler</h3>
         <p>Chrome &amp; Firefox extension for fast, accurate Teletalk job application form filling — with license-based activation, credit system, bKash payments and Telegram-powered support.</p>
         <div class="tech"><span>JavaScript</span><span>Chrome</span><span>Firefox</span><span>Payments</span></div>
         <a class="more" href="https://autofiller.swaptechbd.com/" target="_blank" rel="noopener">Visit Product →</a>
       </div>
-      <div class="card">
+      <div class="card tilt">
         <span class="tag">Desktop Tool</span>
         <h3>ShopMaster</h3>
         <p>PC tool to inspect Android &amp; iPhone hardware specs, battery cycles, screen replacement warnings, and EMI/Kisti finance locks.</p>
         <div class="tech"><span>Python</span><span>Desktop</span><span>Diagnostics</span></div>
         <a class="more" href="https://github.com/codewithriyad/shopmaster" target="_blank" rel="noopener">View on GitHub →</a>
       </div>
-      <div class="card">
+      <div class="card tilt">
         <span class="tag">Private Project</span>
         <h3>AuraNet Hotspot OS</h3>
         <p>OpenWrt-based hotspot &amp; WISP management system featuring cloud mesh, anti-brick SafeMode, dynamic billing and Telegram bot integration.</p>
         <div class="tech"><span>OpenWrt</span><span>WISP</span><span>Telegram Bot</span></div>
       </div>
-      <div class="card">
+      <div class="card tilt">
         <span class="tag fork">Fork · Customized</span>
         <h3>ST Download Manager</h3>
         <p>Open-source Windows download manager with browser video integration, customized under the ST brand.</p>
         <div class="tech"><span>JavaScript</span><span>Windows</span></div>
         <a class="more" href="https://github.com/codewithriyad/ST-Download-Manager" target="_blank" rel="noopener">View on GitHub →</a>
       </div>
-      <div class="card">
+      <div class="card tilt">
         <span class="tag fork">Fork · Customized</span>
         <h3>TeleDrive</h3>
         <p>Turn a private Telegram channel into a personal cloud drive — Android, Windows, Linux and macOS, with auto backup and optional end-to-end encryption.</p>
         <div class="tech"><span>Kotlin</span><span>TypeScript</span><span>Telegram</span></div>
         <a class="more" href="https://github.com/codewithriyad/TeleDrive" target="_blank" rel="noopener">View on GitHub →</a>
       </div>
-      <div class="card">
+      <div class="card tilt">
         <span class="tag">Utility</span>
         <h3>Picnic Fee Collection</h3>
         <p>A small Python utility for collecting and tracking picnic/event fees.</p>
@@ -210,8 +268,19 @@
     </div>
   </section>
 
+  <section class="reveal">
+    <div class="sec-head"><span class="no">04</span><h2>How I Work</h2></div>
+    <p class="sub">Every product goes through the same disciplined cycle.</p>
+    <div class="process">
+      <div class="step"><div class="n">01</div><h3>Idea</h3><p>Start from a real problem people actually face every day.</p></div>
+      <div class="step"><div class="n">02</div><h3>Build</h3><p>Develop fast, test on real data, and polish until it feels effortless.</p></div>
+      <div class="step"><div class="n">03</div><h3>Launch</h3><p>Deploy with licensing, payments and store releases handled end to end.</p></div>
+      <div class="step"><div class="n">04</div><h3>Support</h3><p>Listen to users, fix fast, and keep improving after launch.</p></div>
+    </div>
+  </section>
+
   <section id="skills" class="reveal">
-    <div class="sec-head"><span class="no">04</span><h2>Skills &amp; Tech Stack</h2></div>
+    <div class="sec-head"><span class="no">05</span><h2>Skills &amp; Tech Stack</h2></div>
     <p class="sub">Technologies I use to build and ship products.</p>
     <div class="skills">
       <span class="chip"><b>Python</b></span>
@@ -253,8 +322,18 @@ function tick(){const word=words[w];el.textContent=word.slice(0,c);
   else{c--;if(c===0){del=false;w=(w+1)%words.length}}
   setTimeout(tick,del?38:72)}
 tick();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.reveal').forEach(s=>io.observe(s));
+document.querySelectorAll('.tilt').forEach(card=>{
+  card.addEventListener('mousemove',e=>{
+    const r=card.getBoundingClientRect();
+    const x=e.clientX-r.left,y=e.clientY-r.top;
+    card.style.setProperty('--mx',x+'px');card.style.setProperty('--my',y+'px');
+    const rx=((y/r.height)-.5)*-7,ry=((x/r.width)-.5)*7;
+    card.style.transform=`perspective(800px) rotateX(${rx}deg) rotateY(${ry}deg) translateY(-4px)`;
+  });
+  card.addEventListener('mouseleave',()=>{card.style.transform=''});
+});
 </script>
 </body>
 </html>
